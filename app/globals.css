@@ -260,9 +260,9 @@ body {
 
 /* ─── CONTAINER ───────────────────────────────────── */
 .container-site {
-  max-width: 1440px;
-  margin: 0 auto;
-  padding: 0 80px;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 64px;
 }
 
 @media (max-width: 1024px) {

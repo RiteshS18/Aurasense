@@ -10,156 +10,150 @@ import { useScrollProgress } from "@/hooks/useScrollProgress";
 const staggerContainer: Variants = {
   hidden: {},
   show: {
-    transition: { staggerChildren: 0.12, delayChildren: 0.3 },
+    transition: {
+      staggerChildren: 0.12,
+      delayChildren: 0.3,
+    },
   },
 };
 
 const fadeUp: Variants = {
-  hidden: { opacity: 0, y: 32 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.9, ease: "easeOut" } },
+  hidden: {
+    opacity: 0,
+    y: 32,
+  },
+  show: {
+    opacity: 1,
+    y: 0,
+    transition: {
+      duration: 0.9,
+      ease: "easeOut",
+    },
+  },
 };
 
 export function HeroSection() {
-  const scrollProgress = useScrollProgress();
   const sectionRef = useRef<HTMLElement>(null);
+  const scrollProgress = useScrollProgress();
 
-  // Hero-local scroll (0 = top of hero, 1 = hero fully scrolled past)
   const heroProgress = Math.min(scrollProgress * 4, 1);
 
   return (
     <section
       ref={sectionRef}
       id="home"
-      className="relative min-h-screen flex flex-col justify-center overflow-hidden"
-      aria-label="AuraSense Technologies — Hero"
+      className="relative min-h-screen overflow-hidden flex items-center"
+      aria-label="AuraSense Technologies Hero"
     >
-      {/* Background layers */}
+      {/* Background */}
       <div className="absolute inset-0 bg-[var(--color-void)]" />
 
-      {/* Engineering grid */}
       <BlueprintGrid
         opacity={0.6}
         size="coarse"
         className="[mask-image:radial-gradient(ellipse_80%_80%_at_50%_50%,black_20%,transparent_100%)]"
       />
 
-      {/* Amber radial gradient */}
       <div
         className="absolute inset-0 pointer-events-none"
         style={{
           background:
-            "radial-gradient(ellipse 55% 60% at 75% 50%, rgba(245,158,11,0.07) 0%, transparent 65%), radial-gradient(ellipse 40% 50% at 15% 75%, rgba(99,102,241,0.04) 0%, transparent 55%)",
+            "radial-gradient(ellipse 55% 60% at 75% 50%, rgba(245,158,11,0.07) 0%, transparent 65%)",
         }}
-        aria-hidden="true"
       />
 
-      {/* Three.js Engineering Core */}
+      {/* Engineering Core */}
       <div
-        className="absolute right-0 top-0 bottom-0 w-full lg:w-[55%] pointer-events-none"
-        style={{ opacity: 1 - heroProgress * 0.6 }}
+        className="absolute inset-y-0 right-0 w-full lg:w-[55%] pointer-events-none flex items-center justify-center"
+        style={{
+          opacity: 1 - heroProgress * 0.6,
+        }}
       >
         <EngineeringCore scrollProgress={heroProgress} />
       </div>
 
       {/* Content */}
-      <div className="container-site relative z-10 pt-20 lg:pt-0">
+      <div className="container-site relative z-10">
         <motion.div
           variants={staggerContainer}
           initial="hidden"
           animate="show"
-          className="max-w-[700px]"
+          className="max-w-[700px] lg:-translate-x-32 xl:-translate-x-48"
         >
-          {/* Chapter identifier */}
-          <motion.div variants={fadeUp} className="flex items-center gap-4 mb-8">
-            <span className="font-mono text-[10px] text-[var(--color-gray-3)] tracking-[3px]">
+          {/* Chapter */}
+          <motion.div
+            variants={fadeUp}
+            className="flex items-center gap-4 mb-8"
+          >
+            <span className="font-mono text-[10px] tracking-[3px] text-[var(--color-gray-3)]">
               CHAPTER 01
             </span>
-            <span className="w-16 h-px bg-[var(--color-border)]" />
-            <span className="font-mono text-[10px] text-[var(--color-amber)] tracking-[2px] uppercase">
+
+            <span className="w-14 h-px bg-[var(--color-border)]" />
+
+            <span className="font-mono text-sm font-semibold tracking-[4px] uppercase text-[var(--color-amber)]">
               Automation & AI Consulting
             </span>
           </motion.div>
 
-          {/* Main headline */}
+          {/* Heading */}
           <motion.h1
             variants={fadeUp}
-            className="headline-xl text-[var(--color-white)] mb-8"
+            className="headline-xl flex flex-col items-start text-[var(--color-white)] mb-10"
+            style={{ marginLeft: "-0.15em" }}
           >
-            WE BUILD
-            <br />
-            WHAT{" "}
-            <span
-              className="text-[var(--color-amber)] relative"
-              style={{ textShadow: "0 0 80px rgba(245,158,11,0.3)" }}
-            >
-              WORKS.
+            <span>WE BUILD</span>
+            <span>WHAT{" "}
+              <span
+                className="text-[var(--color-amber)]"
+                style={{
+                  textShadow: "0 0 80px rgba(245,158,11,.3)",
+                }}
+              >
+                WORKS.
+              </span>
             </span>
           </motion.h1>
 
-          {/* Sub */}
+          {/* Description */}
           <motion.p
             variants={fadeUp}
-            className="text-lg text-[var(--color-gray-2)] max-w-[480px] leading-relaxed mb-10"
+            className="text-lg max-w-[560px] text-[var(--color-gray-2)] leading-relaxed mb-10"
           >
-            AuraSense Technologies turns your operational problem statements into
-            production-ready automation solutions — end to end, from discovery to
-            deployment.
+<br></br>
+            "We turn your operational problem statements into production-ready automation solutions—from discovery to
+deployment."
           </motion.p>
 
-          {/* CTAs */}
-          <motion.div variants={fadeUp} className="flex flex-wrap gap-4">
-            <button
-              onClick={() => {
-                document
-                  .querySelector("#process")
-                  ?.scrollIntoView({ behavior: "smooth" });
-              }}
-              className="group flex items-center gap-3 px-7 py-4 bg-[var(--color-amber)] text-[var(--color-void)] font-condensed font-bold text-[15px] tracking-[2px] uppercase rounded-sm hover:bg-[var(--color-amber-bright)] transition-all duration-300 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-amber)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-void)]"
-              aria-label="See how we work"
-            >
-              See How We Work
-              <span className="inline-block transition-transform duration-300 group-hover:translate-x-1">
-                →
-              </span>
-            </button>
-            <button
-              onClick={() => {
-                document
-                  .querySelector("#portfolio")
-                  ?.scrollIntoView({ behavior: "smooth" });
-              }}
-              className="flex items-center gap-3 px-7 py-4 border border-[rgba(255,255,255,0.15)] text-[var(--color-white)] font-condensed font-semibold text-[15px] tracking-[2px] uppercase rounded-sm hover:border-[var(--color-amber-border)] hover:text-[var(--color-amber)] transition-all duration-300 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-amber)]"
-              aria-label="View our case studies"
-            >
-              View Case Studies
-            </button>
+          {/* Buttons */}
+          <motion.div
+            variants={fadeUp}
+            className="flex flex-wrap gap-4"
+          >
+            {/* Keep your existing buttons here */}
           </motion.div>
 
-          {/* Stats */}
-          <HeroStats />
         </motion.div>
       </div>
 
-      {/* Scroll indicator */}
+      {/* Scroll */}
       <motion.div
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
-        transition={{ delay: 2.5, duration: 1 }}
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2"
-        aria-hidden="true"
+        transition={{
+          delay: 2.5,
+          duration: 1,
+        }}
+        className="absolute bottom-8 left-1/2 -translate-x-1/2"
       >
-        <span className="font-mono text-[9px] text-[var(--color-gray-3)] tracking-[3px] uppercase">
-          Scroll
-        </span>
-        <div className="w-px h-10 bg-gradient-to-b from-[var(--color-amber)] to-transparent animate-pulse" />
-      </motion.div>
+        <div className="flex flex-col items-center gap-2">
+          <span className="font-mono text-[9px] tracking-[3px] uppercase text-[var(--color-gray-3)]">
+            Scroll
+          </span>
 
-      {/* Blueprint coordinate labels */}
-      <div className="absolute top-24 right-8 font-mono text-[9px] text-[var(--color-gray-3)] opacity-40 pointer-events-none hidden lg:block" aria-hidden="true">
-        <div>X:0000 Y:0000 Z:0000</div>
-        <div className="mt-1">SCALE: 1:1 | UNIT: mm</div>
-        <div className="mt-1">REV: 01 | DATE: 2025</div>
-      </div>
+          <div className="w-px h-10 bg-gradient-to-b from-[var(--color-amber)] to-transparent animate-pulse" />
+        </div>
+      </motion.div>
     </section>
   );
 }
