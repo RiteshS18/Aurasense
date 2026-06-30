@@ -21,33 +21,33 @@ function EngineeringCoreFallback() {
         xmlns="http://www.w3.org/2000/svg"
       >
         {/* Outer dimension brackets */}
-        <line x1="40" y1="40" x2="70" y2="40" stroke="#F59E0B" strokeWidth="1" opacity="0.4" />
-        <line x1="40" y1="40" x2="40" y2="70" stroke="#F59E0B" strokeWidth="1" opacity="0.4" />
-        <line x1="360" y1="40" x2="330" y2="40" stroke="#F59E0B" strokeWidth="1" opacity="0.4" />
-        <line x1="360" y1="40" x2="360" y2="70" stroke="#F59E0B" strokeWidth="1" opacity="0.4" />
-        <line x1="40" y1="360" x2="70" y2="360" stroke="#F59E0B" strokeWidth="1" opacity="0.4" />
-        <line x1="40" y1="360" x2="40" y2="330" stroke="#F59E0B" strokeWidth="1" opacity="0.4" />
-        <line x1="360" y1="360" x2="330" y2="360" stroke="#F59E0B" strokeWidth="1" opacity="0.4" />
-        <line x1="360" y1="360" x2="360" y2="330" stroke="#F59E0B" strokeWidth="1" opacity="0.4" />
+        <line x1="40" y1="40" x2="70" y2="40" stroke="#7E22CE" strokeWidth="1" opacity="0.4" />
+        <line x1="40" y1="40" x2="40" y2="70" stroke="#7E22CE" strokeWidth="1" opacity="0.4" />
+        <line x1="360" y1="40" x2="330" y2="40" stroke="#7E22CE" strokeWidth="1" opacity="0.4" />
+        <line x1="360" y1="40" x2="360" y2="70" stroke="#7E22CE" strokeWidth="1" opacity="0.4" />
+        <line x1="40" y1="360" x2="70" y2="360" stroke="#7E22CE" strokeWidth="1" opacity="0.4" />
+        <line x1="40" y1="360" x2="40" y2="330" stroke="#7E22CE" strokeWidth="1" opacity="0.4" />
+        <line x1="360" y1="360" x2="330" y2="360" stroke="#7E22CE" strokeWidth="1" opacity="0.4" />
+        <line x1="360" y1="360" x2="360" y2="330" stroke="#7E22CE" strokeWidth="1" opacity="0.4" />
 
         {/* Outer ring */}
-        <circle cx="200" cy="200" r="140" stroke="#F59E0B" strokeWidth="0.5" opacity="0.2" />
+        <circle cx="200" cy="200" r="140" stroke="#7E22CE" strokeWidth="0.5" opacity="0.2" />
         {/* Mid ring */}
-        <circle cx="200" cy="200" r="100" stroke="#F59E0B" strokeWidth="0.5" opacity="0.25" />
+        <circle cx="200" cy="200" r="100" stroke="#7E22CE" strokeWidth="0.5" opacity="0.25" />
         {/* Inner ring */}
-        <circle cx="200" cy="200" r="65" stroke="#F59E0B" strokeWidth="0.5" opacity="0.3" />
+        <circle cx="200" cy="200" r="65" stroke="#7E22CE" strokeWidth="0.5" opacity="0.3" />
 
         {/* Structural octahedron wireframe */}
         <polygon
           points="200,110 270,165 270,235 200,290 130,235 130,165"
-          stroke="#F59E0B"
+          stroke="#7E22CE"
           strokeWidth="0.75"
           fill="none"
           opacity="0.3"
         />
-        <line x1="200" y1="110" x2="200" y2="290" stroke="#F59E0B" strokeWidth="0.5" opacity="0.2" />
-        <line x1="130" y1="165" x2="270" y2="235" stroke="#F59E0B" strokeWidth="0.5" opacity="0.2" />
-        <line x1="130" y1="235" x2="270" y2="165" stroke="#F59E0B" strokeWidth="0.5" opacity="0.2" />
+        <line x1="200" y1="110" x2="200" y2="290" stroke="#7E22CE" strokeWidth="0.5" opacity="0.2" />
+        <line x1="130" y1="165" x2="270" y2="235" stroke="#7E22CE" strokeWidth="0.5" opacity="0.2" />
+        <line x1="130" y1="235" x2="270" y2="165" stroke="#7E22CE" strokeWidth="0.5" opacity="0.2" />
 
         {/* Node markers on mid ring */}
         {[0, 60, 120, 180, 240, 300].map((angle) => {
@@ -58,10 +58,10 @@ function EngineeringCoreFallback() {
             <g key={angle}>
               <polygon
                 points={`${x},${y - 6} ${x + 5},${y + 3} ${x - 5},${y + 3}`}
-                fill="#F59E0B"
+                fill="#7E22CE"
                 opacity="0.6"
               />
-              <line x1="200" y1="200" x2={x} y2={y} stroke="#F59E0B" strokeWidth="0.3" opacity="0.15" />
+              <line x1="200" y1="200" x2={x} y2={y} stroke="#7E22CE" strokeWidth="0.3" opacity="0.15" />
             </g>
           );
         })}
@@ -69,32 +69,32 @@ function EngineeringCoreFallback() {
         {/* Core icosahedron suggestion */}
         <polygon
           points="200,175 215,187 210,205 190,205 185,187"
-          stroke="#F59E0B"
+          stroke="#7E22CE"
           strokeWidth="1"
-          fill="rgba(245,158,11,0.08)"
+          fill="rgba(126, 34, 206,0.08)"
           opacity="0.8"
         />
-        <circle cx="200" cy="200" r="4" fill="#F59E0B" opacity="0.9" />
+        <circle cx="200" cy="200" r="4" fill="#7E22CE" opacity="0.9" />
 
         {/* Circuit pathway lines */}
         <path
           d="M 130 200 Q 160 170 200 165 Q 240 160 270 200"
-          stroke="#F59E0B"
+          stroke="#7E22CE"
           strokeWidth="0.5"
           fill="none"
           opacity="0.2"
         />
         <path
           d="M 200 130 Q 230 160 235 200 Q 240 240 200 270"
-          stroke="#F59E0B"
+          stroke="#7E22CE"
           strokeWidth="0.5"
           fill="none"
           opacity="0.2"
         />
 
         {/* Dimension labels */}
-        <text x="44" y="38" fill="#F59E0B" fontSize="8" fontFamily="JetBrains Mono, monospace" opacity="0.5">X:0000</text>
-        <text x="300" y="38" fill="#F59E0B" fontSize="8" fontFamily="JetBrains Mono, monospace" opacity="0.5">REV:01</text>
+        <text x="44" y="38" fill="#7E22CE" fontSize="8" fontFamily="JetBrains Mono, monospace" opacity="0.5">X:0000</text>
+        <text x="300" y="38" fill="#7E22CE" fontSize="8" fontFamily="JetBrains Mono, monospace" opacity="0.5">REV:01</text>
       </svg>
     </div>
   );

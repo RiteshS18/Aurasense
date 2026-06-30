@@ -13,8 +13,8 @@
   --color-deep: #0d1220;
   --color-surface: #111827;
   --color-overlay: #1a2235;
-  --color-amber: #f59e0b;
-  --color-amber-bright: #fbbf24;
+  --color-amber: #7e22ce;
+  --color-amber-bright: #a855f7;
 
   --breakpoint-sm: 640px;
   --breakpoint-md: 768px;
@@ -30,18 +30,18 @@
   --color-deep: #0d1220;
   --color-surface: #111827;
   --color-overlay: #1a2235;
-  --color-amber: #f59e0b;
-  --color-amber-bright: #fbbf24;
-  --color-amber-dim: rgba(245, 158, 11, 0.08);
-  --color-amber-glow: rgba(245, 158, 11, 0.15);
-  --color-amber-border: rgba(245, 158, 11, 0.2);
+  --color-amber: #7e22ce;
+  --color-amber-bright: #a855f7;
+  --color-amber-dim: rgba(126, 34, 206, 0.08);
+  --color-amber-glow: rgba(126, 34, 206, 0.15);
+  --color-amber-border: rgba(126, 34, 206, 0.2);
   --color-white: #f8fafc;
   --color-gray-1: #e2e8f0;
   --color-gray-2: #94a3b8;
   --color-gray-3: #475569;
   --color-border: rgba(255, 255, 255, 0.06);
   --color-grid: rgba(255, 255, 255, 0.03);
-  --color-cad: rgba(245, 158, 11, 0.06);
+  --color-cad: rgba(126, 34, 206, 0.06);
 
   --duration-fast: 150ms;
   --duration-base: 300ms;
@@ -200,11 +200,11 @@ body {
 /* ─── AMBER GLOW ──────────────────────────────────── */
 .amber-glow {
   box-shadow: 0 0 40px var(--color-amber-glow),
-    0 0 80px rgba(245, 158, 11, 0.05);
+    0 0 80px rgba(126, 34, 206, 0.05);
 }
 
 .amber-text-glow {
-  text-shadow: 0 0 40px rgba(245, 158, 11, 0.4);
+  text-shadow: 0 0 40px rgba(126, 34, 206, 0.4);
 }
 
 /* ─── SCROLLBAR ───────────────────────────────────── */
@@ -223,7 +223,7 @@ body {
 
 /* ─── SELECTION ───────────────────────────────────── */
 ::selection {
-  background: rgba(245, 158, 11, 0.25);
+  background: rgba(126, 34, 206, 0.25);
   color: var(--color-white);
 }
 

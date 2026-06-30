@@ -58,10 +58,10 @@ export function ContactForm() {
       >
         {/* Checkmark */}
         <svg viewBox="0 0 64 64" fill="none" className="w-16 h-16 mb-6">
-          <circle cx="32" cy="32" r="30" stroke="#F59E0B" strokeWidth="1.5" />
+          <circle cx="32" cy="32" r="30" stroke="#7E22CE" strokeWidth="1.5" />
           <path
             d="M 20 32 L 28 40 L 44 24"
-            stroke="#F59E0B"
+            stroke="#7E22CE"
             strokeWidth="2.5"
             strokeLinecap="round"
             strokeLinejoin="round"

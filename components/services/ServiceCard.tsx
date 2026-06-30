@@ -19,7 +19,7 @@ export function ServiceCard({ service, index }: ServiceCardProps) {
         duration: 0.8,
         ease: [0.16, 1, 0.3, 1],
       }}
-      className="group relative bg-[var(--color-deep)] border border-[var(--color-border)] overflow-hidden hover:border-[var(--color-amber-border)] transition-all duration-500"
+      className="group relative bg-[var(--color-deep)] border border-[var(--color-border)] rounded-2xl overflow-hidden hover:border-[var(--color-amber-border)] transition-all duration-500"
       aria-label={`Service: ${service.title}`}
     >
       {/* Amber accent bar — animates in on hover */}
@@ -75,57 +75,57 @@ function ServiceIcon({ id }: { id: string }) {
   const icons: Record<string, React.ReactNode> = {
     "industrial-automation": (
       <svg viewBox="0 0 24 24" fill="none" className="w-6 h-6" aria-hidden="true">
-        <rect x="3" y="8" width="4" height="8" stroke="#F59E0B" strokeWidth="1.5" />
-        <rect x="10" y="5" width="4" height="14" stroke="#F59E0B" strokeWidth="1.5" />
-        <rect x="17" y="10" width="4" height="6" stroke="#F59E0B" strokeWidth="1.5" />
-        <line x1="3" y1="19" x2="21" y2="19" stroke="#F59E0B" strokeWidth="1.5" />
+        <rect x="3" y="8" width="4" height="8" stroke="#7E22CE" strokeWidth="1.5" />
+        <rect x="10" y="5" width="4" height="14" stroke="#7E22CE" strokeWidth="1.5" />
+        <rect x="17" y="10" width="4" height="6" stroke="#7E22CE" strokeWidth="1.5" />
+        <line x1="3" y1="19" x2="21" y2="19" stroke="#7E22CE" strokeWidth="1.5" />
       </svg>
     ),
     "ai-ml-integration": (
       <svg viewBox="0 0 24 24" fill="none" className="w-6 h-6" aria-hidden="true">
-        <circle cx="12" cy="12" r="3" stroke="#F59E0B" strokeWidth="1.5" />
-        <circle cx="4" cy="6" r="1.5" stroke="#F59E0B" strokeWidth="1.5" />
-        <circle cx="20" cy="6" r="1.5" stroke="#F59E0B" strokeWidth="1.5" />
-        <circle cx="4" cy="18" r="1.5" stroke="#F59E0B" strokeWidth="1.5" />
-        <circle cx="20" cy="18" r="1.5" stroke="#F59E0B" strokeWidth="1.5" />
-        <line x1="5.5" y1="6.5" x2="9.5" y2="10" stroke="#F59E0B" strokeWidth="1" opacity="0.6" />
-        <line x1="18.5" y1="6.5" x2="14.5" y2="10" stroke="#F59E0B" strokeWidth="1" opacity="0.6" />
-        <line x1="5.5" y1="17.5" x2="9.5" y2="14" stroke="#F59E0B" strokeWidth="1" opacity="0.6" />
-        <line x1="18.5" y1="17.5" x2="14.5" y2="14" stroke="#F59E0B" strokeWidth="1" opacity="0.6" />
+        <circle cx="12" cy="12" r="3" stroke="#7E22CE" strokeWidth="1.5" />
+        <circle cx="4" cy="6" r="1.5" stroke="#7E22CE" strokeWidth="1.5" />
+        <circle cx="20" cy="6" r="1.5" stroke="#7E22CE" strokeWidth="1.5" />
+        <circle cx="4" cy="18" r="1.5" stroke="#7E22CE" strokeWidth="1.5" />
+        <circle cx="20" cy="18" r="1.5" stroke="#7E22CE" strokeWidth="1.5" />
+        <line x1="5.5" y1="6.5" x2="9.5" y2="10" stroke="#7E22CE" strokeWidth="1" opacity="0.6" />
+        <line x1="18.5" y1="6.5" x2="14.5" y2="10" stroke="#7E22CE" strokeWidth="1" opacity="0.6" />
+        <line x1="5.5" y1="17.5" x2="9.5" y2="14" stroke="#7E22CE" strokeWidth="1" opacity="0.6" />
+        <line x1="18.5" y1="17.5" x2="14.5" y2="14" stroke="#7E22CE" strokeWidth="1" opacity="0.6" />
       </svg>
     ),
     "iot-monitoring": (
       <svg viewBox="0 0 24 24" fill="none" className="w-6 h-6" aria-hidden="true">
-        <circle cx="12" cy="12" r="2" fill="#F59E0B" />
-        <path d="M8 12 C8 9.8 9.8 8 12 8 C14.2 8 16 9.8 16 12" stroke="#F59E0B" strokeWidth="1.5" strokeLinecap="round" />
-        <path d="M5 12 C5 7.6 8.1 4 12 4 C15.9 4 19 7.6 19 12" stroke="#F59E0B" strokeWidth="1.5" strokeLinecap="round" />
-        <line x1="12" y1="14" x2="12" y2="20" stroke="#F59E0B" strokeWidth="1.5" />
-        <line x1="9" y1="20" x2="15" y2="20" stroke="#F59E0B" strokeWidth="1.5" />
+        <circle cx="12" cy="12" r="2" fill="#7E22CE" />
+        <path d="M8 12 C8 9.8 9.8 8 12 8 C14.2 8 16 9.8 16 12" stroke="#7E22CE" strokeWidth="1.5" strokeLinecap="round" />
+        <path d="M5 12 C5 7.6 8.1 4 12 4 C15.9 4 19 7.6 19 12" stroke="#7E22CE" strokeWidth="1.5" strokeLinecap="round" />
+        <line x1="12" y1="14" x2="12" y2="20" stroke="#7E22CE" strokeWidth="1.5" />
+        <line x1="9" y1="20" x2="15" y2="20" stroke="#7E22CE" strokeWidth="1.5" />
       </svg>
     ),
     "agritech-systems": (
       <svg viewBox="0 0 24 24" fill="none" className="w-6 h-6" aria-hidden="true">
-        <path d="M12 3 C12 3 5 8 5 14 C5 17.9 8.1 21 12 21 C15.9 21 19 17.9 19 14 C19 8 12 3 12 3Z" stroke="#F59E0B" strokeWidth="1.5" />
-        <line x1="12" y1="21" x2="12" y2="12" stroke="#F59E0B" strokeWidth="1.5" />
-        <line x1="12" y1="16" x2="8" y2="13" stroke="#F59E0B" strokeWidth="1" opacity="0.6" />
-        <line x1="12" y1="14" x2="16" y2="11" stroke="#F59E0B" strokeWidth="1" opacity="0.6" />
+        <path d="M12 3 C12 3 5 8 5 14 C5 17.9 8.1 21 12 21 C15.9 21 19 17.9 19 14 C19 8 12 3 12 3Z" stroke="#7E22CE" strokeWidth="1.5" />
+        <line x1="12" y1="21" x2="12" y2="12" stroke="#7E22CE" strokeWidth="1.5" />
+        <line x1="12" y1="16" x2="8" y2="13" stroke="#7E22CE" strokeWidth="1" opacity="0.6" />
+        <line x1="12" y1="14" x2="16" y2="11" stroke="#7E22CE" strokeWidth="1" opacity="0.6" />
       </svg>
     ),
     "energy-power": (
       <svg viewBox="0 0 24 24" fill="none" className="w-6 h-6" aria-hidden="true">
-        <polyline points="13,2 13,9 21,9 11,22 11,15 3,15" stroke="#F59E0B" strokeWidth="1.5" strokeLinejoin="round" />
+        <polyline points="13,2 13,9 21,9 11,22 11,15 3,15" stroke="#7E22CE" strokeWidth="1.5" strokeLinejoin="round" />
       </svg>
     ),
     "process-digitisation": (
       <svg viewBox="0 0 24 24" fill="none" className="w-6 h-6" aria-hidden="true">
-        <rect x="3" y="3" width="7" height="7" stroke="#F59E0B" strokeWidth="1.5" />
-        <rect x="14" y="3" width="7" height="7" stroke="#F59E0B" strokeWidth="1.5" />
-        <rect x="3" y="14" width="7" height="7" stroke="#F59E0B" strokeWidth="1.5" />
-        <rect x="14" y="14" width="7" height="7" stroke="#F59E0B" strokeWidth="1.5" />
-        <line x1="10" y1="6.5" x2="14" y2="6.5" stroke="#F59E0B" strokeWidth="1" />
-        <line x1="10" y1="17.5" x2="14" y2="17.5" stroke="#F59E0B" strokeWidth="1" />
-        <line x1="6.5" y1="10" x2="6.5" y2="14" stroke="#F59E0B" strokeWidth="1" />
-        <line x1="17.5" y1="10" x2="17.5" y2="14" stroke="#F59E0B" strokeWidth="1" />
+        <rect x="3" y="3" width="7" height="7" stroke="#7E22CE" strokeWidth="1.5" />
+        <rect x="14" y="3" width="7" height="7" stroke="#7E22CE" strokeWidth="1.5" />
+        <rect x="3" y="14" width="7" height="7" stroke="#7E22CE" strokeWidth="1.5" />
+        <rect x="14" y="14" width="7" height="7" stroke="#7E22CE" strokeWidth="1.5" />
+        <line x1="10" y1="6.5" x2="14" y2="6.5" stroke="#7E22CE" strokeWidth="1" />
+        <line x1="10" y1="17.5" x2="14" y2="17.5" stroke="#7E22CE" strokeWidth="1" />
+        <line x1="6.5" y1="10" x2="6.5" y2="14" stroke="#7E22CE" strokeWidth="1" />
+        <line x1="17.5" y1="10" x2="17.5" y2="14" stroke="#7E22CE" strokeWidth="1" />
       </svg>
     ),
   };

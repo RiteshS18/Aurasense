@@ -103,10 +103,10 @@ export function ContactSection() {
                   <svg viewBox="0 0 20 20" fill="none" className="w-5 h-5">
                     <path
                       d="M10 2C7.24 2 5 4.24 5 7c0 3.53 5 11 5 11s5-7.47 5-11c0-2.76-2.24-5-5-5z"
-                      stroke="#F59E0B"
+                      stroke="#7E22CE"
                       strokeWidth="1.5"
                     />
-                    <circle cx="10" cy="7" r="2" stroke="#F59E0B" strokeWidth="1.5" />
+                    <circle cx="10" cy="7" r="2" stroke="#7E22CE" strokeWidth="1.5" />
                   </svg>
                 }
                 label="Location"
@@ -115,8 +115,8 @@ export function ContactSection() {
               <ContactInfoItem
                 icon={
                   <svg viewBox="0 0 20 20" fill="none" className="w-5 h-5">
-                    <rect x="2" y="4" width="16" height="12" rx="2" stroke="#F59E0B" strokeWidth="1.5" />
-                    <path d="M2 7L10 12L18 7" stroke="#F59E0B" strokeWidth="1.5" />
+                    <rect x="2" y="4" width="16" height="12" rx="2" stroke="#7E22CE" strokeWidth="1.5" />
+                    <path d="M2 7L10 12L18 7" stroke="#7E22CE" strokeWidth="1.5" />
                   </svg>
                 }
                 label="Email"
@@ -126,10 +126,10 @@ export function ContactSection() {
               <ContactInfoItem
                 icon={
                   <svg viewBox="0 0 20 20" fill="none" className="w-5 h-5">
-                    <rect x="3" y="2" width="14" height="16" rx="2" stroke="#F59E0B" strokeWidth="1.5" />
-                    <line x1="7" y1="7" x2="13" y2="7" stroke="#F59E0B" strokeWidth="1" />
-                    <line x1="7" y1="10" x2="13" y2="10" stroke="#F59E0B" strokeWidth="1" />
-                    <line x1="7" y1="13" x2="10" y2="13" stroke="#F59E0B" strokeWidth="1" />
+                    <rect x="3" y="2" width="14" height="16" rx="2" stroke="#7E22CE" strokeWidth="1.5" />
+                    <line x1="7" y1="7" x2="13" y2="7" stroke="#7E22CE" strokeWidth="1" />
+                    <line x1="7" y1="10" x2="13" y2="10" stroke="#7E22CE" strokeWidth="1" />
+                    <line x1="7" y1="13" x2="10" y2="13" stroke="#7E22CE" strokeWidth="1" />
                   </svg>
                 }
                 label="Registration"

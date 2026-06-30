@@ -15,15 +15,15 @@ const config: Config = {
         surface: "#111827",
         overlay: "#1a2235",
         amber: {
-          DEFAULT: "#F59E0B",
-          bright: "#FBBF24",
-          dim: "rgba(245,158,11,0.08)",
-          glow: "rgba(245,158,11,0.15)",
-          border: "rgba(245,158,11,0.2)",
+          DEFAULT: "#7E22CE",
+          bright: "#A855F7",
+          dim: "rgba(126,34,206,0.08)",
+          glow: "rgba(126,34,206,0.15)",
+          border: "rgba(126,34,206,0.2)",
         },
         border: {
           DEFAULT: "rgba(255,255,255,0.06)",
-          amber: "rgba(245,158,11,0.2)",
+          amber: "rgba(126,34,206,0.2)",
         },
       },
       fontFamily: {
@@ -100,9 +100,9 @@ const config: Config = {
         "engineering-grid":
           "linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px)",
         "cad-grid":
-          "linear-gradient(rgba(245,158,11,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(245,158,11,0.06) 1px, transparent 1px)",
+          "linear-gradient(rgba(126,34,206,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(126,34,206,0.06) 1px, transparent 1px)",
         "amber-radial":
-          "radial-gradient(ellipse 60% 50% at 70% 50%, rgba(245,158,11,0.08) 0%, transparent 70%)",
+          "radial-gradient(ellipse 60% 50% at 70% 50%, rgba(126,34,206,0.08) 0%, transparent 70%)",
       },
       backgroundSize: {
         "grid-48": "48px 48px",

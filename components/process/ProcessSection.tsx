@@ -11,117 +11,117 @@ function StepDiagram({ stepNumber }: { stepNumber: string }) {
     "01": (
       <svg viewBox="0 0 280 200" fill="none" className="w-full max-w-[280px]">
         {/* Site/building */}
-        <rect x="80" y="60" width="120" height="90" stroke="#F59E0B" strokeWidth="1" fill="rgba(245,158,11,0.04)" />
-        <rect x="100" y="80" width="30" height="40" stroke="#F59E0B" strokeWidth="0.75" fill="rgba(245,158,11,0.06)" />
-        <rect x="150" y="80" width="30" height="40" stroke="#F59E0B" strokeWidth="0.75" fill="rgba(245,158,11,0.06)" />
+        <rect x="80" y="60" width="120" height="90" stroke="#7E22CE" strokeWidth="1" fill="rgba(126, 34, 206,0.04)" />
+        <rect x="100" y="80" width="30" height="40" stroke="#7E22CE" strokeWidth="0.75" fill="rgba(126, 34, 206,0.06)" />
+        <rect x="150" y="80" width="30" height="40" stroke="#7E22CE" strokeWidth="0.75" fill="rgba(126, 34, 206,0.06)" />
         {/* Team/people indicators */}
-        <circle cx="115" cy="125" r="4" stroke="#F59E0B" strokeWidth="1" />
-        <circle cx="165" cy="125" r="4" stroke="#F59E0B" strokeWidth="1" />
+        <circle cx="115" cy="125" r="4" stroke="#7E22CE" strokeWidth="1" />
+        <circle cx="165" cy="125" r="4" stroke="#7E22CE" strokeWidth="1" />
         {/* Measurement lines */}
-        <line x1="60" y1="60" x2="60" y2="150" stroke="#F59E0B" strokeWidth="0.5" opacity="0.4" />
-        <line x1="55" y1="60" x2="65" y2="60" stroke="#F59E0B" strokeWidth="0.5" opacity="0.4" />
-        <line x1="55" y1="150" x2="65" y2="150" stroke="#F59E0B" strokeWidth="0.5" opacity="0.4" />
-        <text x="30" y="110" fill="#F59E0B" fontSize="8" fontFamily="JetBrains Mono" opacity="0.6" transform="rotate(-90 45 110)">FACILITY</text>
+        <line x1="60" y1="60" x2="60" y2="150" stroke="#7E22CE" strokeWidth="0.5" opacity="0.4" />
+        <line x1="55" y1="60" x2="65" y2="60" stroke="#7E22CE" strokeWidth="0.5" opacity="0.4" />
+        <line x1="55" y1="150" x2="65" y2="150" stroke="#7E22CE" strokeWidth="0.5" opacity="0.4" />
+        <text x="30" y="110" fill="#7E22CE" fontSize="8" fontFamily="JetBrains Mono" opacity="0.6" transform="rotate(-90 45 110)">FACILITY</text>
         {/* Problem statement box */}
-        <rect x="95" y="168" width="90" height="20" stroke="#F59E0B" strokeWidth="0.75" fill="rgba(245,158,11,0.05)" rx="2" />
-        <text x="140" y="182" fill="#F59E0B" fontSize="7" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.8">PROBLEM STATEMENT</text>
+        <rect x="95" y="168" width="90" height="20" stroke="#7E22CE" strokeWidth="0.75" fill="rgba(126, 34, 206,0.05)" rx="2" />
+        <text x="140" y="182" fill="#7E22CE" fontSize="7" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.8">PROBLEM STATEMENT</text>
         {/* Label */}
-        <text x="140" y="25" fill="#F59E0B" fontSize="9" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.5">SITE ASSESSMENT DIAGRAM</text>
+        <text x="140" y="25" fill="#7E22CE" fontSize="9" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.5">SITE ASSESSMENT DIAGRAM</text>
         <text x="140" y="38" fill="#94A3B8" fontSize="7" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.4">DISCOVERY PHASE — STEP 01</text>
       </svg>
     ),
     "02": (
       <svg viewBox="0 0 280 200" fill="none" className="w-full max-w-[280px]">
         {/* System architecture boxes */}
-        <rect x="10" y="20" width="60" height="30" stroke="#F59E0B" strokeWidth="0.75" fill="rgba(245,158,11,0.06)" />
-        <text x="40" y="40" fill="#F59E0B" fontSize="7" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.7">SENSORS</text>
-        <rect x="110" y="20" width="60" height="30" stroke="#F59E0B" strokeWidth="0.75" fill="rgba(245,158,11,0.06)" />
-        <text x="140" y="40" fill="#F59E0B" fontSize="7" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.7">CONTROL</text>
-        <rect x="210" y="20" width="60" height="30" stroke="#F59E0B" strokeWidth="0.75" fill="rgba(245,158,11,0.06)" />
-        <text x="240" y="40" fill="#F59E0B" fontSize="7" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.7">CLOUD</text>
+        <rect x="10" y="20" width="60" height="30" stroke="#7E22CE" strokeWidth="0.75" fill="rgba(126, 34, 206,0.06)" />
+        <text x="40" y="40" fill="#7E22CE" fontSize="7" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.7">SENSORS</text>
+        <rect x="110" y="20" width="60" height="30" stroke="#7E22CE" strokeWidth="0.75" fill="rgba(126, 34, 206,0.06)" />
+        <text x="140" y="40" fill="#7E22CE" fontSize="7" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.7">CONTROL</text>
+        <rect x="210" y="20" width="60" height="30" stroke="#7E22CE" strokeWidth="0.75" fill="rgba(126, 34, 206,0.06)" />
+        <text x="240" y="40" fill="#7E22CE" fontSize="7" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.7">CLOUD</text>
         {/* Connectors */}
-        <line x1="70" y1="35" x2="110" y2="35" stroke="#F59E0B" strokeWidth="0.75" markerEnd="url(#arrow)" opacity="0.6" />
-        <line x1="170" y1="35" x2="210" y2="35" stroke="#F59E0B" strokeWidth="0.75" opacity="0.6" />
+        <line x1="70" y1="35" x2="110" y2="35" stroke="#7E22CE" strokeWidth="0.75" markerEnd="url(#arrow)" opacity="0.6" />
+        <line x1="170" y1="35" x2="210" y2="35" stroke="#7E22CE" strokeWidth="0.75" opacity="0.6" />
         {/* Technology selection matrix */}
-        <rect x="10" y="80" width="260" height="90" stroke="#F59E0B" strokeWidth="0.5" fill="none" opacity="0.3" />
+        <rect x="10" y="80" width="260" height="90" stroke="#7E22CE" strokeWidth="0.5" fill="none" opacity="0.3" />
         {["ESP32", "MQTT", "ZMPT101B", "TFLite", "React", "Node.js"].map((tech, i) => (
           <g key={tech}>
-            <rect x={10 + (i % 3) * 88} y={85 + Math.floor(i / 3) * 40} width="82" height="32" stroke="#F59E0B" strokeWidth="0.5" fill="rgba(245,158,11,0.04)" />
-            <text x={51 + (i % 3) * 88} y={104 + Math.floor(i / 3) * 40} fill="#F59E0B" fontSize="7" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.7">{tech}</text>
+            <rect x={10 + (i % 3) * 88} y={85 + Math.floor(i / 3) * 40} width="82" height="32" stroke="#7E22CE" strokeWidth="0.5" fill="rgba(126, 34, 206,0.04)" />
+            <text x={51 + (i % 3) * 88} y={104 + Math.floor(i / 3) * 40} fill="#7E22CE" fontSize="7" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.7">{tech}</text>
           </g>
         ))}
-        <text x="140" y="15" fill="#F59E0B" fontSize="9" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.5">SYSTEM ARCHITECTURE — REV.01</text>
+        <text x="140" y="15" fill="#7E22CE" fontSize="9" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.5">SYSTEM ARCHITECTURE — REV.01</text>
       </svg>
     ),
     "03": (
       <svg viewBox="0 0 280 200" fill="none" className="w-full max-w-[280px]">
         {/* Prototype board outline */}
-        <rect x="20" y="30" width="240" height="140" rx="4" stroke="#F59E0B" strokeWidth="1" fill="rgba(245,158,11,0.04)" />
+        <rect x="20" y="30" width="240" height="140" rx="4" stroke="#7E22CE" strokeWidth="1" fill="rgba(126, 34, 206,0.04)" />
         {/* Components */}
-        <rect x="30" y="50" width="40" height="30" stroke="#F59E0B" strokeWidth="0.75" fill="rgba(245,158,11,0.08)" />
-        <text x="50" y="70" fill="#F59E0B" fontSize="6" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.7">MCU</text>
-        <rect x="90" y="50" width="30" height="30" stroke="#F59E0B" strokeWidth="0.75" fill="rgba(245,158,11,0.06)" />
-        <text x="105" y="70" fill="#F59E0B" fontSize="6" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.7">SEN</text>
-        <rect x="140" y="50" width="40" height="30" stroke="#F59E0B" strokeWidth="0.75" fill="rgba(245,158,11,0.06)" />
-        <text x="160" y="70" fill="#F59E0B" fontSize="6" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.7">RELAY</text>
-        <rect x="200" y="50" width="50" height="30" stroke="#F59E0B" strokeWidth="0.75" fill="rgba(245,158,11,0.06)" />
-        <text x="225" y="70" fill="#F59E0B" fontSize="6" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.7">POWER</text>
+        <rect x="30" y="50" width="40" height="30" stroke="#7E22CE" strokeWidth="0.75" fill="rgba(126, 34, 206,0.08)" />
+        <text x="50" y="70" fill="#7E22CE" fontSize="6" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.7">MCU</text>
+        <rect x="90" y="50" width="30" height="30" stroke="#7E22CE" strokeWidth="0.75" fill="rgba(126, 34, 206,0.06)" />
+        <text x="105" y="70" fill="#7E22CE" fontSize="6" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.7">SEN</text>
+        <rect x="140" y="50" width="40" height="30" stroke="#7E22CE" strokeWidth="0.75" fill="rgba(126, 34, 206,0.06)" />
+        <text x="160" y="70" fill="#7E22CE" fontSize="6" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.7">RELAY</text>
+        <rect x="200" y="50" width="50" height="30" stroke="#7E22CE" strokeWidth="0.75" fill="rgba(126, 34, 206,0.06)" />
+        <text x="225" y="70" fill="#7E22CE" fontSize="6" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.7">POWER</text>
         {/* Circuit traces */}
-        <line x1="70" y1="65" x2="90" y2="65" stroke="#F59E0B" strokeWidth="0.75" opacity="0.5" />
-        <line x1="120" y1="65" x2="140" y2="65" stroke="#F59E0B" strokeWidth="0.75" opacity="0.5" />
-        <line x1="180" y1="65" x2="200" y2="65" stroke="#F59E0B" strokeWidth="0.75" opacity="0.5" />
+        <line x1="70" y1="65" x2="90" y2="65" stroke="#7E22CE" strokeWidth="0.75" opacity="0.5" />
+        <line x1="120" y1="65" x2="140" y2="65" stroke="#7E22CE" strokeWidth="0.75" opacity="0.5" />
+        <line x1="180" y1="65" x2="200" y2="65" stroke="#7E22CE" strokeWidth="0.75" opacity="0.5" />
         {/* Status: WORKING */}
-        <rect x="90" y="145" width="100" height="16" stroke="#F59E0B" strokeWidth="0.75" rx="2" />
-        <text x="140" y="157" fill="#F59E0B" fontSize="8" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.9">STATUS: WORKING</text>
-        <text x="140" y="20" fill="#F59E0B" fontSize="9" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.5">PROTOTYPE — DEV BOARD</text>
+        <rect x="90" y="145" width="100" height="16" stroke="#7E22CE" strokeWidth="0.75" rx="2" />
+        <text x="140" y="157" fill="#7E22CE" fontSize="8" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.9">STATUS: WORKING</text>
+        <text x="140" y="20" fill="#7E22CE" fontSize="9" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.5">PROTOTYPE — DEV BOARD</text>
       </svg>
     ),
     "04": (
       <svg viewBox="0 0 280 200" fill="none" className="w-full max-w-[280px]">
         {/* PCB layout */}
-        <rect x="20" y="20" width="240" height="160" rx="6" stroke="#F59E0B" strokeWidth="1.5" fill="rgba(245,158,11,0.03)" />
+        <rect x="20" y="20" width="240" height="160" rx="6" stroke="#7E22CE" strokeWidth="1.5" fill="rgba(126, 34, 206,0.03)" />
         {/* Mounting holes */}
         {[[30,30],[270,30],[30,170],[270,170]].map(([cx,cy],i) => (
-          <circle key={i} cx={cx} cy={cy} r="5" stroke="#F59E0B" strokeWidth="0.75" fill="none" opacity="0.5" />
+          <circle key={i} cx={cx} cy={cy} r="5" stroke="#7E22CE" strokeWidth="0.75" fill="none" opacity="0.5" />
         ))}
         {/* Component zones */}
-        <rect x="35" y="45" width="80" height="60" stroke="#F59E0B" strokeWidth="0.5" fill="rgba(245,158,11,0.06)" />
-        <text x="75" y="79" fill="#F59E0B" fontSize="6" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.6">CONTROL MCU</text>
-        <rect x="130" y="45" width="60" height="60" stroke="#F59E0B" strokeWidth="0.5" fill="rgba(245,158,11,0.04)" />
-        <text x="160" y="79" fill="#F59E0B" fontSize="6" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.6">COMM</text>
-        <rect x="205" y="45" width="45" height="60" stroke="#F59E0B" strokeWidth="0.5" fill="rgba(245,158,11,0.04)" />
-        <text x="227" y="79" fill="#F59E0B" fontSize="6" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.6">PWR</text>
+        <rect x="35" y="45" width="80" height="60" stroke="#7E22CE" strokeWidth="0.5" fill="rgba(126, 34, 206,0.06)" />
+        <text x="75" y="79" fill="#7E22CE" fontSize="6" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.6">CONTROL MCU</text>
+        <rect x="130" y="45" width="60" height="60" stroke="#7E22CE" strokeWidth="0.5" fill="rgba(126, 34, 206,0.04)" />
+        <text x="160" y="79" fill="#7E22CE" fontSize="6" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.6">COMM</text>
+        <rect x="205" y="45" width="45" height="60" stroke="#7E22CE" strokeWidth="0.5" fill="rgba(126, 34, 206,0.04)" />
+        <text x="227" y="79" fill="#7E22CE" fontSize="6" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.6">PWR</text>
         {/* Traces */}
-        <polyline points="115,75 130,75" stroke="#F59E0B" strokeWidth="1" opacity="0.4" />
-        <polyline points="190,75 205,75" stroke="#F59E0B" strokeWidth="1" opacity="0.4" />
+        <polyline points="115,75 130,75" stroke="#7E22CE" strokeWidth="1" opacity="0.4" />
+        <polyline points="190,75 205,75" stroke="#7E22CE" strokeWidth="1" opacity="0.4" />
         {/* Bottom row */}
-        <rect x="35" y="120" width="215" height="40" stroke="#F59E0B" strokeWidth="0.5" fill="rgba(245,158,11,0.03)" />
-        <text x="142" y="144" fill="#F59E0B" fontSize="6" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.5">I/O TERMINAL BLOCK — 16 CHANNELS</text>
-        <text x="140" y="12" fill="#F59E0B" fontSize="9" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.5">PRODUCTION PCB — FINAL REV</text>
+        <rect x="35" y="120" width="215" height="40" stroke="#7E22CE" strokeWidth="0.5" fill="rgba(126, 34, 206,0.03)" />
+        <text x="142" y="144" fill="#7E22CE" fontSize="6" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.5">I/O TERMINAL BLOCK — 16 CHANNELS</text>
+        <text x="140" y="12" fill="#7E22CE" fontSize="9" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.5">PRODUCTION PCB — FINAL REV</text>
       </svg>
     ),
     "05": (
       <svg viewBox="0 0 280 200" fill="none" className="w-full max-w-[280px]">
         {/* Installation site */}
-        <rect x="20" y="40" width="240" height="130" stroke="#F59E0B" strokeWidth="0.5" fill="rgba(245,158,11,0.03)" opacity="0.4" />
+        <rect x="20" y="40" width="240" height="130" stroke="#7E22CE" strokeWidth="0.5" fill="rgba(126, 34, 206,0.03)" opacity="0.4" />
         {/* Control panel */}
-        <rect x="40" y="60" width="70" height="90" rx="2" stroke="#F59E0B" strokeWidth="1" fill="rgba(245,158,11,0.06)" />
-        <text x="75" y="80" fill="#F59E0B" fontSize="7" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.7">CONTROL</text>
-        <text x="75" y="91" fill="#F59E0B" fontSize="7" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.7">PANEL</text>
+        <rect x="40" y="60" width="70" height="90" rx="2" stroke="#7E22CE" strokeWidth="1" fill="rgba(126, 34, 206,0.06)" />
+        <text x="75" y="80" fill="#7E22CE" fontSize="7" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.7">CONTROL</text>
+        <text x="75" y="91" fill="#7E22CE" fontSize="7" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.7">PANEL</text>
         {/* Status lights */}
         <circle cx="75" cy="105" r="6" fill="rgba(34,197,94,0.7)" />
-        <circle cx="75" cy="120" r="6" fill="rgba(245,158,11,0.7)" />
-        <circle cx="75" cy="135" r="6" fill="rgba(245,158,11,0.2)" stroke="#F59E0B" strokeWidth="0.5" />
+        <circle cx="75" cy="120" r="6" fill="rgba(126, 34, 206,0.7)" />
+        <circle cx="75" cy="135" r="6" fill="rgba(126, 34, 206,0.2)" stroke="#7E22CE" strokeWidth="0.5" />
         {/* Wiring */}
-        <line x1="110" y1="105" x2="170" y2="105" stroke="#F59E0B" strokeWidth="1" opacity="0.4" strokeDasharray="4 2" />
-        <line x1="110" y1="120" x2="170" y2="120" stroke="#F59E0B" strokeWidth="1" opacity="0.4" strokeDasharray="4 2" />
+        <line x1="110" y1="105" x2="170" y2="105" stroke="#7E22CE" strokeWidth="1" opacity="0.4" strokeDasharray="4 2" />
+        <line x1="110" y1="120" x2="170" y2="120" stroke="#7E22CE" strokeWidth="1" opacity="0.4" strokeDasharray="4 2" />
         {/* Field equipment */}
-        <rect x="170" y="85" width="70" height="60" stroke="#F59E0B" strokeWidth="0.75" fill="rgba(245,158,11,0.04)" />
-        <text x="205" y="119" fill="#F59E0B" fontSize="6" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.6">FIELD UNIT</text>
+        <rect x="170" y="85" width="70" height="60" stroke="#7E22CE" strokeWidth="0.75" fill="rgba(126, 34, 206,0.04)" />
+        <text x="205" y="119" fill="#7E22CE" fontSize="6" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.6">FIELD UNIT</text>
         {/* Checkmark — system live */}
-        <path d="M 120 20 L 130 30 L 150 10" stroke="#F59E0B" strokeWidth="2" strokeLinecap="round" fill="none" />
-        <circle cx="135" cy="20" r="14" stroke="#F59E0B" strokeWidth="0.75" fill="none" />
-        <text x="140" y="8" fill="#F59E0B" fontSize="9" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.5">SYSTEM: LIVE</text>
+        <path d="M 120 20 L 130 30 L 150 10" stroke="#7E22CE" strokeWidth="2" strokeLinecap="round" fill="none" />
+        <circle cx="135" cy="20" r="14" stroke="#7E22CE" strokeWidth="0.75" fill="none" />
+        <text x="140" y="8" fill="#7E22CE" fontSize="9" fontFamily="JetBrains Mono" textAnchor="middle" opacity="0.5">SYSTEM: LIVE</text>
       </svg>
     ),
   };
@@ -131,7 +131,17 @@ function StepDiagram({ stepNumber }: { stepNumber: string }) {
 
 export function ProcessSection() {
   const [activeStep, setActiveStep] = useState(0);
+  const [isHovered, setIsHovered] = useState(false);
   const sectionRef = useRef<HTMLElement>(null);
+
+  // Auto-advance stages
+  useEffect(() => {
+    if (isHovered) return;
+    const interval = setInterval(() => {
+      setActiveStep((prev) => (prev + 1) % processSteps.length);
+    }, 5000);
+    return () => clearInterval(interval);
+  }, [isHovered]);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -160,31 +170,54 @@ export function ProcessSection() {
       id="process"
       className="section-base bg-[var(--color-abyss)] relative"
       aria-label="Our Engineering Process"
+      onMouseEnter={() => setIsHovered(true)}
+      onMouseLeave={() => setIsHovered(false)}
     >
       <BlueprintGrid opacity={0.5} size="coarse" withCorners withCoords />
 
       <div className="container-site relative z-10">
-        <SectionEyebrow code="CH.04" label="Building Reliable Systems" />
+        <motion.div
+          initial={{ opacity: 0, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+          className="flex items-center gap-4 mb-8"
+        >
+          <span className="font-mono text-[10px] tracking-[3px] text-[var(--color-gray-3)]">
+            CHAPTER 04
+          </span>
+
+          <span className="w-14 h-px bg-[var(--color-border)]" />
+
+          <span className="font-mono text-sm font-semibold tracking-[4px] uppercase text-[var(--color-amber)]">
+            Building Reliable Systems
+          </span>
+        </motion.div>
+
         <motion.h2
           initial={{ opacity: 0, y: 32 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
-          className="headline-lg text-[var(--color-white)] mb-4"
+          className="headline-lg text-[var(--color-white)]"
         >
           HOW WE
           <br />
           DELIVER
         </motion.h2>
+
         <motion.p
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ delay: 0.15, duration: 0.8 }}
-          className="text-[var(--color-gray-2)] text-lg max-w-[520px] mb-20"
+          transition={{ delay: 0.15, duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+          className="text-[var(--color-gray-2)] text-lg max-w-[540px] mb-16 leading-relaxed"
         >
+          <br></br>
           A structured five-stage pipeline — from understanding your problem to a
           live, installed solution at your facility.
+          <br></br>
+          <br></br>
         </motion.p>
 
         {/* Process pipeline — desktop horizontal progress */}
@@ -242,11 +275,11 @@ export function ProcessSection() {
               <p className="text-base text-[var(--color-gray-2)] leading-relaxed mb-6">
                 {processSteps[activeStep].detail}
               </p>
-              <div className="p-4 bg-[var(--color-deep)] border-l-2 border-[var(--color-amber)] rounded-r-sm">
-                <div className="font-mono text-[9px] text-[var(--color-gray-3)] tracking-[2px] uppercase mb-1">
+              <div className="mt-6 py-5 pl-6 pr-4 bg-[var(--color-deep)] border-l-[3px] border-[var(--color-amber)] rounded-r-lg shadow-sm">
+                <div className="font-mono text-[10px] text-[var(--color-gray-3)] tracking-[2px] uppercase mb-2">
                   Deliverable
                 </div>
-                <div className="text-sm text-[var(--color-white)] font-medium">
+                <div className="text-base text-[var(--color-white)] font-medium">
                   {processSteps[activeStep].deliverable}
                 </div>
               </div>

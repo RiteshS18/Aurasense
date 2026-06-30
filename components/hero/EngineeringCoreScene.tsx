@@ -24,7 +24,7 @@ interface EngineeringCoreSceneProps {
 // Reusable line primitive using Three.js Line via primitive
 function ThreeLine({
   points,
-  color = "#F59E0B",
+  color = "#7E22CE",
   opacity = 0.3,
   lineRef,
 }: {
@@ -70,7 +70,7 @@ function NodeMarker({
   return (
     <mesh ref={meshRef} position={position}>
       <octahedronGeometry args={[0.06, 0]} />
-      <meshBasicMaterial color="#F59E0B" transparent opacity={0.6} />
+      <meshBasicMaterial color="#7E22CE" transparent opacity={0.6} />
     </mesh>
   );
 }
@@ -125,7 +125,7 @@ function OrbitalRing({
   return (
     <group ref={groupRef}>
       <mesh geometry={ringGeometry}>
-        <meshBasicMaterial color="#F59E0B" transparent opacity={0.3} />
+        <meshBasicMaterial color="#7E22CE" transparent opacity={0.3} />
       </mesh>
       {nodePositions.map((pos, i) => (
         <NodeMarker key={i} position={pos} delay={i * 0.4} />
@@ -147,7 +147,7 @@ function CircuitPath({
   const linePrimitive = useMemo(() => {
     const geo = new THREE.BufferGeometry().setFromPoints(points);
     const mat = new THREE.LineBasicMaterial({
-      color: "#F59E0B",
+      color: "#7E22CE",
       transparent: true,
       opacity: 0.2,
     });
@@ -179,7 +179,7 @@ function StructuralFrame() {
     <mesh ref={meshRef}>
       <octahedronGeometry args={[0.9, 1]} />
       <meshBasicMaterial
-        color="#F59E0B"
+        color="#7E22CE"
         wireframe
         transparent
         opacity={0.12}
@@ -208,15 +208,15 @@ function PrecisionCore() {
     <>
       <mesh ref={glowRef}>
         <sphereGeometry args={[0.4, 16, 16]} />
-        <meshBasicMaterial color="#F59E0B" transparent opacity={0.08} />
+        <meshBasicMaterial color="#7E22CE" transparent opacity={0.08} />
       </mesh>
       <mesh ref={meshRef}>
         <icosahedronGeometry args={[0.18, 1]} />
-        <meshBasicMaterial color="#F59E0B" wireframe transparent opacity={0.7} />
+        <meshBasicMaterial color="#7E22CE" wireframe transparent opacity={0.7} />
       </mesh>
       <mesh>
         <sphereGeometry args={[0.04, 8, 8]} />
-        <meshBasicMaterial color="#FBBF24" />
+        <meshBasicMaterial color="#A855F7" />
       </mesh>
     </>
   );
@@ -242,7 +242,7 @@ function DimensionBrackets() {
     bracketSegments.map(([a, b]) => {
       const geo = new THREE.BufferGeometry().setFromPoints([a, b]);
       const mat = new THREE.LineBasicMaterial({
-        color: "#F59E0B",
+        color: "#7E22CE",
         transparent: true,
         opacity: 0.25,
       });
@@ -287,7 +287,7 @@ function SensorArray() {
         new THREE.Vector3(...pos),
       ]);
       const mat = new THREE.LineBasicMaterial({
-        color: "#F59E0B",
+        color: "#7E22CE",
         transparent: true,
         opacity: 0.05,
       });
@@ -307,7 +307,7 @@ function SensorArray() {
       {sensorPositions.map((pos, i) => (
         <mesh key={i} position={pos}>
           <boxGeometry args={[0.04, 0.04, 0.04]} />
-          <meshBasicMaterial color="#F59E0B" transparent opacity={0.5} />
+          <meshBasicMaterial color="#7E22CE" transparent opacity={0.5} />
         </mesh>
       ))}
       {sensorLinePrimitives.map((prim, i) => (

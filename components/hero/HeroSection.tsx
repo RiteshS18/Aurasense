@@ -58,7 +58,7 @@ export function HeroSection() {
         className="absolute inset-0 pointer-events-none"
         style={{
           background:
-            "radial-gradient(ellipse 55% 60% at 75% 50%, rgba(245,158,11,0.07) 0%, transparent 65%)",
+            "radial-gradient(ellipse 55% 60% at 75% 50%, rgba(126, 34, 206,0.07) 0%, transparent 65%)",
         }}
       />
 
@@ -93,7 +93,7 @@ export function HeroSection() {
 
             <span className="font-mono text-sm font-semibold tracking-[4px] uppercase text-[var(--color-amber)]">
               Automation & AI Consulting
-            </span>
+            </span>   
           </motion.div>
 
           {/* Heading */}
@@ -107,7 +107,7 @@ export function HeroSection() {
               <span
                 className="text-[var(--color-amber)]"
                 style={{
-                  textShadow: "0 0 80px rgba(245,158,11,.3)",
+                  textShadow: "0 0 80px rgba(126, 34, 206,.3)",
                 }}
               >
                 WORKS.
@@ -121,8 +121,8 @@ export function HeroSection() {
             className="text-lg max-w-[560px] text-[var(--color-gray-2)] leading-relaxed mb-10"
           >
 <br></br>
-            "We turn your operational problem statements into production-ready automation solutions—from discovery to
-deployment."
+            ❝We turn your operational problem statements into production-ready automation solutions—from discovery to
+deployment.❞
           </motion.p>
 
           {/* Buttons */}

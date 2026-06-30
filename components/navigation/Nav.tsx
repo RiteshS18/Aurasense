@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import Image from "next/image";
 import { navItems } from "@/content/site-content";
 
 export function Nav() {
@@ -64,28 +65,21 @@ export function Nav() {
             className="flex items-center gap-3 group focus-visible:outline-none"
             aria-label="AuraSense Technologies — Home"
           >
-            <div className="relative w-8 h-8 flex-shrink-0">
-              <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
-                <polygon
-                  points="16,2 30,25 2,25"
-                  stroke="#F59E0B"
-                  strokeWidth="1.5"
-                  fill="none"
-                />
-                <polygon
-                  points="16,8 24,22 8,22"
-                  stroke="#F59E0B"
-                  strokeWidth="1"
-                  fill="rgba(245,158,11,0.08)"
-                />
-                <circle cx="16" cy="16" r="2" fill="#F59E0B" />
-              </svg>
+            <div className="relative w-12 h-12 flex-shrink-0 overflow-hidden rounded-full">
+              <Image
+                src="/logo.png"
+                alt="AuraSense Logo"
+                width={48}
+                height={48}
+                className="w-full h-full object-cover"
+                priority
+              />
             </div>
-            <div>
-              <span className="font-condensed font-black text-lg tracking-[3px] text-[var(--color-white)] group-hover:text-[var(--color-amber)] transition-colors duration-300">
-                AURASENSE
+            <div className="flex flex-col justify-center">
+              <span className="font-sans font-bold text-2xl tracking-[1px] text-[var(--color-white)] group-hover:text-[var(--color-amber-bright)] transition-colors duration-300 leading-none">
+                AuraSense
               </span>
-              <span className="block font-mono text-[8px] tracking-[2px] text-[var(--color-gray-3)] uppercase mt-0.5">
+              <span className="block font-mono text-[10px] tracking-[3px] text-[var(--color-amber-bright)] uppercase mt-1 leading-none">
                 Technologies
               </span>
             </div>

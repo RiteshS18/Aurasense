@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Image from "next/image";
 import { navItems, siteConfig } from "@/content/site-content";
 
 export function Footer() {
@@ -22,16 +23,18 @@ export function Footer() {
           {/* Brand */}
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <svg viewBox="0 0 32 32" fill="none" className="w-8 h-8" aria-hidden="true">
-                <polygon points="16,2 30,25 2,25" stroke="#F59E0B" strokeWidth="1.5" fill="none" />
-                <polygon points="16,8 24,22 8,22" stroke="#F59E0B" strokeWidth="1" fill="rgba(245,158,11,0.08)" />
-                <circle cx="16" cy="16" r="2" fill="#F59E0B" />
-              </svg>
-              <div>
-                <div className="font-condensed font-black text-xl tracking-[3px] text-[var(--color-white)]">
-                  AURASENSE
+              <Image
+                src="/logo.png"
+                alt="AuraSense Logo"
+                width={48}
+                height={48}
+                className="w-12 h-12 object-cover rounded-full overflow-hidden"
+              />
+              <div className="flex flex-col justify-center">
+                <div className="font-sans font-bold text-2xl tracking-[1px] text-[var(--color-white)] leading-none">
+                  AuraSense
                 </div>
-                <div className="font-mono text-[8px] tracking-[2px] text-[var(--color-gray-3)] uppercase">
+                <div className="font-mono text-[10px] tracking-[3px] text-[var(--color-amber-bright)] uppercase mt-1 leading-none">
                   Technologies
                 </div>
               </div>

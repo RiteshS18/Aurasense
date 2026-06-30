@@ -47,7 +47,7 @@ export function PortfolioSection() {
         </div>
 
         {/* Case files */}
-        <div className="flex flex-col gap-8">
+        <div className="flex flex-col gap-16 lg:gap-24">
           {caseStudies.map((study, i) => (
             <CaseFile key={study.id} study={study} index={i} />
           ))}
