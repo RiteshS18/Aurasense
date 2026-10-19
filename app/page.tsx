@@ -53,7 +53,7 @@ export default function Home() {
       <ScrollProgress />
       <Nav />
 
-      {/* Cinematic chapters */}
+      {/* Main sections */}
       <HeroSection />
       <IndustrySection />
       <ServicesSection />

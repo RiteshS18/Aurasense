@@ -1,20 +1,17 @@
 import { z } from "zod";
 
 export const contactFormSchema = z.object({
-  name: z
+  firstName: z
     .string()
-    .min(2, "Name must be at least 2 characters")
-    .max(100, "Name too long"),
-  company: z
-    .string()
-    .min(1, "Company name is required")
-    .max(200, "Company name too long"),
+    .min(1, "First name is required")
+    .max(100, "First name too long"),
+  lastName: z.string().max(100, "Last name too long").optional().or(z.literal("")),
   email: z.string().email("Please enter a valid email address"),
-  industry: z.string().min(1, "Please select your industry"),
+  phone: z.string().max(30, "Phone number too long").optional().or(z.literal("")),
   message: z
     .string()
-    .min(20, "Please describe your problem in at least 20 characters")
-    .max(2000, "Message too long"),
+    .min(5, "Please enter your message")
+    .max(3000, "Message too long"),
 });
 
 export type ContactFormSchema = z.infer<typeof contactFormSchema>;

@@ -20,7 +20,7 @@ export function HeroStats() {
           <div className="font-condensed font-black text-5xl lg:text-6xl text-[var(--color-amber)] leading-none">
             <AnimatedCounter value={stat.value} suffix={stat.suffix} />
           </div>
-          <div className="font-mono text-[10px] text-[var(--color-gray-3)] mt-2 tracking-[1.5px] uppercase leading-relaxed">
+          <div className="font-mono text-[10px] text-[var(--color-gray-2)] font-medium mt-2 tracking-[1.5px] uppercase leading-relaxed">
             {stat.label}
           </div>
         </div>

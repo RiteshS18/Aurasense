@@ -26,8 +26,8 @@ export function SectionEyebrow({
           [{code}]
         </span>
       )}
-      <span className="w-8 h-px bg-[var(--color-amber)] flex-shrink-0" />
-      <span className="eyebrow">{label}</span>
+      <span className="w-8 h-px bg-[var(--color-highlight)] flex-shrink-0" />
+      <span className="eyebrow text-[var(--color-highlight)] font-semibold tracking-[4px]">{label}</span>
     </motion.div>
   );
 }

@@ -9,21 +9,35 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        void: "#050810",
-        abyss: "#080C18",
-        deep: "#0D1220",
-        surface: "#111827",
-        overlay: "#1a2235",
+        void: "#F5F1FB",
+        abyss: "#EDE6F7",
+        deep: "#FFFFFF",
+        surface: "#FFFFFF",
+        overlay: "#F8F5FC",
+        text: {
+          DEFAULT: "#241A3D",
+          muted: "#5E5577",
+          subtle: "#7E749C",
+        },
+        primary: {
+          DEFAULT: "#5B3FA6",
+          hover: "#7452CA",
+          dim: "rgba(91,63,166,0.07)",
+          glow: "rgba(91,63,166,0.14)",
+          border: "rgba(91,63,166,0.22)",
+        },
+        highlight: "#9A5A1A",
+        trace: "#F0C48A",
         amber: {
-          DEFAULT: "#7E22CE",
-          bright: "#A855F7",
-          dim: "rgba(126,34,206,0.08)",
-          glow: "rgba(126,34,206,0.15)",
-          border: "rgba(126,34,206,0.2)",
+          DEFAULT: "#5B3FA6",
+          bright: "#7452CA",
+          dim: "rgba(91,63,166,0.07)",
+          glow: "rgba(91,63,166,0.14)",
+          border: "rgba(91,63,166,0.22)",
         },
         border: {
-          DEFAULT: "rgba(255,255,255,0.06)",
-          amber: "rgba(126,34,206,0.2)",
+          DEFAULT: "#D9CFEE",
+          amber: "rgba(91,63,166,0.22)",
         },
       },
       fontFamily: {

@@ -7,15 +7,40 @@ import { motion, AnimatePresence } from "framer-motion";
 import { contactFormSchema, type ContactFormSchema } from "@/schemas/contact";
 import { submitContactForm } from "@/actions/contact";
 
-const industries = [
-  "Agriculture & Farming",
-  "Manufacturing",
-  "Textiles",
-  "Energy & Utilities",
-  "Food Processing",
-  "Security & Surveillance",
-  "Other",
-];
+const labelClass =
+  "text-xs font-semibold uppercase tracking-wide text-[var(--color-text)]";
+
+const inputBase =
+  "w-full bg-[var(--color-overlay)] border border-transparent text-[var(--color-text)] text-sm outline-none transition-all duration-200 placeholder:text-[var(--color-gray-3)] focus:bg-white focus:border-[#5B3FA6] focus:ring-4 focus:ring-[#5B3FA6]/10";
+
+const pillPad = { padding: "0.95rem 1.25rem" };
+const areaPad = { padding: "1.1rem 1.25rem" };
+
+function Field({
+  id,
+  label,
+  error,
+  children,
+}: {
+  id: string;
+  label: string;
+  error?: string;
+  children: React.ReactNode;
+}) {
+  return (
+    <div className="flex flex-col gap-2.5">
+      <label htmlFor={id} className={labelClass}>
+        {label}
+      </label>
+      {children}
+      {error && (
+        <p id={`${id}-error`} role="alert" className="text-xs text-red-500">
+          {error}
+        </p>
+      )}
+    </div>
+  );
+}
 
 export function ContactForm() {
   const [submitState, setSubmitState] = useState<
@@ -54,29 +79,29 @@ export function ContactForm() {
       <motion.div
         initial={{ opacity: 0, scale: 0.95 }}
         animate={{ opacity: 1, scale: 1 }}
-        className="flex flex-col items-center justify-center py-16 px-8 border border-[var(--color-amber-border)] bg-[var(--color-amber-dim)] text-center"
+        className="flex h-full flex-col items-center justify-center gap-5 text-center"
+        style={{ padding: "4rem 1rem" }}
       >
-        {/* Checkmark */}
-        <svg viewBox="0 0 64 64" fill="none" className="w-16 h-16 mb-6">
-          <circle cx="32" cy="32" r="30" stroke="#7E22CE" strokeWidth="1.5" />
-          <path
-            d="M 20 32 L 28 40 L 44 24"
-            stroke="#7E22CE"
-            strokeWidth="2.5"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          />
-        </svg>
-        <h3 className="font-condensed font-black text-3xl text-[var(--color-white)] mb-3">
-          Problem Statement Received
-        </h3>
-        <p className="text-[var(--color-gray-2)] text-base mb-6 max-w-[360px]">
-          We&apos;ll review your challenge and come back with a concrete engineering
-          plan — not a sales pitch.
-        </p>
-        <div className="font-mono text-[10px] text-[var(--color-amber)] tracking-[2px]">
-          EXPECT RESPONSE WITHIN 24 HOURS
+        <div className="flex h-16 w-16 items-center justify-center rounded-full border border-[rgba(91,63,166,0.2)] bg-[rgba(91,63,166,0.08)]">
+          <svg viewBox="0 0 24 24" fill="none" className="h-8 w-8 text-[#5B3FA6]" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+            <polyline points="20 6 9 17 4 12" />
+          </svg>
         </div>
+        <h3 className="text-2xl font-bold text-[var(--color-text)]">
+          Message Sent Successfully
+        </h3>
+        <p className="max-w-[360px] text-base leading-relaxed text-[var(--color-gray-2)]">
+          Thank you for reaching out. We&apos;ve received your message and will
+          get back to you shortly.
+        </p>
+        <button
+          type="button"
+          onClick={() => setSubmitState("idle")}
+          style={{ padding: "0.65rem 1.5rem" }}
+          className="rounded-full border border-[var(--color-border)] text-xs font-semibold uppercase tracking-wider text-[var(--color-text)] transition-colors hover:border-[#5B3FA6] hover:text-[#5B3FA6]"
+        >
+          Send Another Message
+        </button>
       </motion.div>
     );
   }
@@ -84,204 +109,110 @@ export function ContactForm() {
   return (
     <form
       onSubmit={handleSubmit(onSubmit)}
-      className="flex flex-col gap-4"
+      className="flex flex-col gap-6"
       noValidate
       aria-label="Contact form"
     >
-      {/* Row 1: Name + Company */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-        <div>
-          <label
-            htmlFor="contact-name"
-            className="block font-mono text-[10px] text-[var(--color-gray-3)] tracking-[2px] uppercase mb-2"
-          >
-            Your Name *
-          </label>
+      <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
+        <Field id="contact-first-name" label="First Name" error={errors.firstName?.message}>
           <input
-            id="contact-name"
+            id="contact-first-name"
             type="text"
-            autoComplete="name"
-            placeholder="Ramesh Kumar"
-            {...register("name")}
-            className={`w-full bg-[var(--color-surface)] border text-[var(--color-white)] px-4 py-3.5 font-sans text-sm outline-none transition-all duration-300 rounded-sm placeholder:text-[var(--color-gray-3)] focus:border-[var(--color-amber)] focus:bg-[var(--color-overlay)] ${
-              errors.name
-                ? "border-red-500/50"
-                : "border-[var(--color-border)]"
-            }`}
-            aria-invalid={!!errors.name}
-            aria-describedby={errors.name ? "name-error" : undefined}
+            autoComplete="given-name"
+            placeholder="First Name"
+            {...register("firstName")}
+            style={pillPad}
+            className={`${inputBase} rounded-full ${errors.firstName ? "!border-red-400" : ""}`}
+            aria-invalid={!!errors.firstName}
+            aria-describedby={errors.firstName ? "contact-first-name-error" : undefined}
           />
-          {errors.name && (
-            <p
-              id="name-error"
-              role="alert"
-              className="mt-1.5 font-mono text-[10px] text-red-400"
-            >
-              {errors.name.message}
-            </p>
-          )}
-        </div>
-        <div>
-          <label
-            htmlFor="contact-company"
-            className="block font-mono text-[10px] text-[var(--color-gray-3)] tracking-[2px] uppercase mb-2"
-          >
-            Company / Organisation *
-          </label>
+        </Field>
+
+        <Field id="contact-last-name" label="Last Name">
           <input
-            id="contact-company"
+            id="contact-last-name"
             type="text"
-            autoComplete="organization"
-            placeholder="Your Company"
-            {...register("company")}
-            className={`w-full bg-[var(--color-surface)] border text-[var(--color-white)] px-4 py-3.5 font-sans text-sm outline-none transition-all duration-300 rounded-sm placeholder:text-[var(--color-gray-3)] focus:border-[var(--color-amber)] focus:bg-[var(--color-overlay)] ${
-              errors.company
-                ? "border-red-500/50"
-                : "border-[var(--color-border)]"
-            }`}
-            aria-invalid={!!errors.company}
-            aria-describedby={errors.company ? "company-error" : undefined}
+            autoComplete="family-name"
+            placeholder="Last Name"
+            {...register("lastName")}
+            style={pillPad}
+            className={`${inputBase} rounded-full`}
           />
-          {errors.company && (
-            <p id="company-error" role="alert" className="mt-1.5 font-mono text-[10px] text-red-400">
-              {errors.company.message}
-            </p>
-          )}
-        </div>
+        </Field>
       </div>
 
-      {/* Email */}
-      <div>
-        <label
-          htmlFor="contact-email"
-          className="block font-mono text-[10px] text-[var(--color-gray-3)] tracking-[2px] uppercase mb-2"
-        >
-          Email Address *
-        </label>
+      <Field id="contact-email" label="Email Address" error={errors.email?.message}>
         <input
           id="contact-email"
           type="email"
           autoComplete="email"
-          placeholder="you@company.com"
+          placeholder="Email address"
           {...register("email")}
-          className={`w-full bg-[var(--color-surface)] border text-[var(--color-white)] px-4 py-3.5 font-sans text-sm outline-none transition-all duration-300 rounded-sm placeholder:text-[var(--color-gray-3)] focus:border-[var(--color-amber)] focus:bg-[var(--color-overlay)] ${
-            errors.email ? "border-red-500/50" : "border-[var(--color-border)]"
-          }`}
+          style={pillPad}
+          className={`${inputBase} rounded-full ${errors.email ? "!border-red-400" : ""}`}
           aria-invalid={!!errors.email}
-          aria-describedby={errors.email ? "email-error" : undefined}
+          aria-describedby={errors.email ? "contact-email-error" : undefined}
         />
-        {errors.email && (
-          <p id="email-error" role="alert" className="mt-1.5 font-mono text-[10px] text-red-400">
-            {errors.email.message}
-          </p>
-        )}
-      </div>
+      </Field>
 
-      {/* Industry */}
-      <div>
-        <label
-          htmlFor="contact-industry"
-          className="block font-mono text-[10px] text-[var(--color-gray-3)] tracking-[2px] uppercase mb-2"
-        >
-          Industry / Sector *
-        </label>
-        <select
-          id="contact-industry"
-          {...register("industry")}
-          className={`w-full bg-[var(--color-surface)] border text-[var(--color-white)] px-4 py-3.5 font-sans text-sm outline-none transition-all duration-300 rounded-sm focus:border-[var(--color-amber)] focus:bg-[var(--color-overlay)] appearance-none cursor-pointer ${
-            errors.industry
-              ? "border-red-500/50"
-              : "border-[var(--color-border)]"
-          }`}
-          aria-invalid={!!errors.industry}
-          aria-describedby={errors.industry ? "industry-error" : undefined}
-          style={{ backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M4 6L8 10L12 6' stroke='%23475569' strokeWidth='1.5' strokeLinecap='round'/%3E%3C/svg%3E")`, backgroundRepeat: "no-repeat", backgroundPosition: "right 14px center", backgroundSize: "16px" }}
-        >
-          <option value="" disabled>
-            Select your sector
-          </option>
-          {industries.map((ind) => (
-            <option key={ind} value={ind} className="bg-[#111827]">
-              {ind}
-            </option>
-          ))}
-        </select>
-        {errors.industry && (
-          <p id="industry-error" role="alert" className="mt-1.5 font-mono text-[10px] text-red-400">
-            {errors.industry.message}
-          </p>
-        )}
-      </div>
+      <Field id="contact-phone" label="Phone Number">
+        <input
+          id="contact-phone"
+          type="tel"
+          autoComplete="tel"
+          placeholder="Phone Number"
+          {...register("phone")}
+          style={pillPad}
+          className={`${inputBase} rounded-full`}
+        />
+      </Field>
 
-      {/* Problem description */}
-      <div>
-        <label
-          htmlFor="contact-message"
-          className="block font-mono text-[10px] text-[var(--color-gray-3)] tracking-[2px] uppercase mb-2"
-        >
-          Describe Your Problem *
-        </label>
+      <Field id="contact-message" label="Message" error={errors.message?.message}>
         <textarea
           id="contact-message"
-          placeholder="What's breaking, what's slow, or what you wish was automated. Be as specific as you can — we'll come back with a concrete plan."
+          placeholder="Type here..."
           rows={5}
           {...register("message")}
-          className={`w-full bg-[var(--color-surface)] border text-[var(--color-white)] px-4 py-3.5 font-sans text-sm outline-none transition-all duration-300 rounded-sm placeholder:text-[var(--color-gray-3)] focus:border-[var(--color-amber)] focus:bg-[var(--color-overlay)] resize-y min-h-[120px] ${
-            errors.message
-              ? "border-red-500/50"
-              : "border-[var(--color-border)]"
-          }`}
+          style={areaPad}
+          className={`${inputBase} min-h-[150px] resize-y rounded-3xl ${errors.message ? "!border-red-400" : ""}`}
           aria-invalid={!!errors.message}
-          aria-describedby={errors.message ? "message-error" : undefined}
+          aria-describedby={errors.message ? "contact-message-error" : undefined}
         />
-        {errors.message && (
-          <p id="message-error" role="alert" className="mt-1.5 font-mono text-[10px] text-red-400">
-            {errors.message.message}
-          </p>
-        )}
-      </div>
+      </Field>
 
-      {/* Error state */}
       <AnimatePresence>
         {submitState === "error" && (
           <motion.div
             initial={{ opacity: 0, y: -8 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -8 }}
-            className="p-4 border border-red-500/30 bg-red-500/5 rounded-sm"
+            style={{ padding: "1rem 1.25rem" }}
+            className="rounded-2xl border border-red-500/30 bg-red-500/5"
             role="alert"
           >
-            <p className="font-mono text-[11px] text-red-400">{errorMessage}</p>
+            <p className="text-sm text-red-500">{errorMessage}</p>
           </motion.div>
         )}
       </AnimatePresence>
 
-      {/* Submit */}
       <button
         type="submit"
         disabled={submitState === "loading"}
-        className="group relative flex items-center justify-center gap-3 w-full py-4 px-8 bg-[var(--color-amber)] text-[var(--color-void)] font-condensed font-bold text-[15px] tracking-[2px] uppercase rounded-sm hover:bg-[var(--color-amber-bright)] transition-all duration-300 disabled:opacity-70 disabled:cursor-not-allowed hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-amber)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-void)]"
-        aria-label="Send problem statement"
+        style={{ backgroundColor: "#5B3FA6", color: "#FFFFFF", padding: "1rem 2rem" }}
+        className="mt-2 flex w-full items-center justify-center gap-2 rounded-full text-[15px] font-semibold tracking-wide shadow-[0_8px_24px_rgba(91,63,166,0.28)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_12px_32px_rgba(91,63,166,0.4)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5B3FA6] focus-visible:ring-offset-2 active:translate-y-0 disabled:cursor-not-allowed disabled:opacity-70"
       >
         {submitState === "loading" ? (
           <>
             <span
-              className="w-4 h-4 border-2 border-[var(--color-void)] border-t-transparent rounded-full animate-spin"
+              className="h-4 w-4 animate-spin rounded-full border-2 border-white border-t-transparent"
               aria-hidden="true"
             />
-            Sending...
+            <span>Sending...</span>
           </>
         ) : (
-          <>
-            Send Problem Statement
-            <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
-          </>
+          <span>Send Message</span>
         )}
       </button>
-
-      <p className="font-mono text-[9px] text-[var(--color-gray-3)] tracking-[1px] text-center mt-2">
-        We don&apos;t spam. We&apos;ll respond within 24 hours with a concrete plan.
-      </p>
     </form>
   );
 }

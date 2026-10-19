@@ -6,7 +6,7 @@ export const size = { width: 32, height: 32 };
 export const contentType = 'image/png';
 
 export default function Icon() {
-  const logoPath = path.join(process.cwd(), 'public', 'logo.png');
+  const logoPath = path.join(process.cwd(), 'public', 'logo-mark.png');
   const logoData = fs.readFileSync(logoPath);
   const base64Logo = `data:image/png;base64,${logoData.toString('base64')}`;
 
@@ -19,12 +19,10 @@ export default function Icon() {
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'center',
-          borderRadius: '50%',
-          overflow: 'hidden',
           backgroundColor: 'transparent',
         }}
       >
-        <img src={base64Logo} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+        <img src={base64Logo} style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
       </div>
     ),
     { ...size }

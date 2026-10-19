@@ -5,8 +5,8 @@ export const siteConfig: SiteConfig = {
   tagline: "Automation. Intelligence. Delivered.",
   description:
     "AuraSense Technologies engineers bespoke automation systems — from discovery to deployment. AI, Industrial Automation, Robotics, Embedded Systems, IoT.",
-  email: "hello@aurasense.in",
-  location: "Erode District, Tamil Nadu, India",
+  email: "hello.aurasense@gmail.com",
+  location: "Bangalore, India",
   registration: "MCA Incorporated · DPIIT Startup India",
 };
 
@@ -20,58 +20,34 @@ export const navItems: NavItem[] = [
 
 export const services: Service[] = [
   {
-    id: "industrial-automation",
-    icon: "⚙",
-    title: "Industrial Automation",
-    description:
-      "Custom PLC-level and embedded control systems for manufacturing, agri-processing, and factory floors — engineered for your exact workflow, not adapted from a template.",
-    tags: ["ESP32", "PLCs", "SCADA", "Sensors", "Relay Logic"],
-    depth: "From sensor wiring to control panel commissioning",
-  },
-  {
-    id: "ai-ml-integration",
-    icon: "◈",
-    title: "AI & ML Integration",
-    description:
-      "Predictive analytics, computer vision, and edge-AI deployment that runs on your hardware — not someone else's cloud subscription. Models trained on your operational data.",
-    tags: ["Edge AI", "LSTM", "Vision", "Anomaly Detection", "TFLite"],
-    depth: "Model training through embedded deployment",
-  },
-  {
-    id: "iot-monitoring",
-    icon: "◉",
-    title: "IoT & Remote Monitoring",
-    description:
-      "Connected sensor networks with real-time dashboards, intelligent alerts, and remote control — built for reliability in field and industrial conditions.",
-    tags: ["MQTT", "Telegram Bot", "Dashboard", "OTA Updates"],
-    depth: "Field-hardened connectivity architecture",
-  },
-  {
-    id: "agritech-systems",
-    icon: "◬",
-    title: "AgriTech Systems",
-    description:
-      "Precision irrigation controllers, crop monitoring, and farm automation that reduces input costs and increases yield predictability — designed for Tamil Nadu's agricultural realities.",
-    tags: ["Irrigation", "Solar", "Motor Protection", "NTP Scheduling"],
-    depth: "End-to-end farm automation systems",
-  },
-  {
-    id: "energy-power",
+    id: "pcb-design",
     icon: "◫",
-    title: "Energy & Power Systems",
+    image: "/services/pcb-design.png",
+    title: "PCB design and board delivery",
     description:
-      "3-phase monitoring, voltage protection, and smart energy management with automated fault detection and load balancing — protecting industrial equipment from grid instability.",
-    tags: ["3-Phase", "ZMPT101B", "Protection", "Load Balancing"],
-    depth: "Power quality monitoring and protection",
+      "Schematic, layout, component sourcing, fabrication, assembly and testing. You receive boards that are ready to use, along with design files and a bill of materials.",
+    tags: ["Schematic", "Layout", "Sourcing", "Fabrication", "Assembly & Testing", "BOM"],
+    depth: "Schematic to tested production boards",
   },
   {
-    id: "process-digitisation",
-    icon: "◪",
-    title: "Process Digitisation",
+    id: "automation-projects",
+    icon: "⚙",
+    image: "/services/automation-projects.png",
+    title: "Automation projects",
     description:
-      "Convert manual, paper-based, or analogue workflows into tracked, auditable, and automatable digital processes. No ERP required. No unnecessary complexity.",
-    tags: ["Workflow", "HMI", "Cloud Sync", "Audit Trail"],
-    depth: "Analogue-to-digital operational transformation",
+      "Tell us the problem you want solved. We scope it, plan the milestones, and build the control system, firmware and electronics to match.",
+    tags: ["Scoping", "Milestones", "Control Systems", "Firmware", "Electronics"],
+    depth: "Problem statement to deployed system",
+  },
+  {
+    id: "custom-modules",
+    icon: "◈",
+    image: "/services/custom-modules.png",
+    title: "Custom modules",
+    description:
+      "Sensor, control and power modules sized for your product, designed so they can be built in small batches now and scaled later.",
+    tags: ["Sensors", "Control Modules", "Power Modules", "Small Batches", "Scalable"],
+    depth: "Batch manufacturing & modular scaling",
   },
 ];
 

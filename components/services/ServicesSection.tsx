@@ -17,7 +17,7 @@ export function ServicesSection() {
         className="absolute inset-0 pointer-events-none"
         style={{
           background:
-            "radial-gradient(ellipse 70% 40% at 50% 0%, rgba(126, 34, 206,0.04) 0%, transparent 60%)",
+            "radial-gradient(ellipse 70% 40% at 50% 0%, rgba(91, 63, 166, 0.05) 0%, transparent 60%)",
         }}
         aria-hidden="true"
       />
@@ -29,15 +29,10 @@ export function ServicesSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-          className="flex items-center gap-4 mb-8"
+          className="flex items-center gap-3 mb-8"
         >
-          <span className="font-mono text-[10px] tracking-[3px] text-[var(--color-gray-3)]">
-            CHAPTER 03
-          </span>
-
-          <span className="w-14 h-px bg-[var(--color-border)]" />
-
-          <span className="font-mono text-sm font-semibold tracking-[4px] uppercase text-[var(--color-amber)]">
+          <span className="w-8 h-px bg-[var(--color-highlight)] flex-shrink-0" />
+          <span className="font-mono text-xs md:text-sm font-semibold tracking-[4px] uppercase text-[var(--color-highlight)]">
             Engineering Intelligence
           </span>
         </motion.div>
@@ -47,27 +42,24 @@ export function ServicesSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
-          className="headline-lg text-[var(--color-white)]"
+          className="headline-lg text-[var(--color-text)]"
         >
           OUR
           <br />
-          SERVICES
+          <span className="text-[#5B3FA6]">SERVICES</span>
         </motion.h2>
         <motion.p
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ delay: 0.15, duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-          className="text-[var(--color-gray-2)] text-lg max-w-[540px] mb-16 leading-relaxed"
+          className="text-[var(--color-gray-2)] text-lg max-w-[620px] mb-14 leading-relaxed"
         >
-          <br></br>
           ❝We don&apos;t sell software packages. We engineer bespoke automation
           systems around your constraints — from first principles.❞
-          <br></br>
-          <br></br>
         </motion.p>
         {/* Services Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10">
           {services.map((service, i) => (
             <ServiceCard key={service.id} service={service} index={i} />
           ))}
@@ -87,11 +79,10 @@ export function ServicesSection() {
                 .querySelector("#contact")
                 ?.scrollIntoView({ behavior: "smooth" });
             }}
-            className="group flex items-center gap-3 font-mono text-[11px] text-[var(--color-amber)] tracking-[2px] uppercase hover:gap-5 transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-amber)] rounded-sm"
+            className="group inline-flex items-center gap-3 font-sans font-semibold text-[14px] text-[#5B3FA6] hover:text-[#7452CA] tracking-wide uppercase hover:gap-4 transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5B3FA6] rounded-lg px-3 py-2"
             aria-label="Discuss your requirements"
           >
-            <br></br>
-            Discuss Your Requirements
+            <span>Discuss Your Requirements</span>
             <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
           </button>
         </motion.div>

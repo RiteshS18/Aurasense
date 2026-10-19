@@ -48,7 +48,7 @@ export function Nav() {
         transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
         className={`fixed top-0 left-0 right-0 z-[100] transition-all duration-500 ${
           scrolled
-            ? "bg-[rgba(5,8,16,0.92)] backdrop-blur-xl border-b border-[var(--color-border)]"
+            ? "bg-[rgba(245,241,251,0.94)] backdrop-blur-xl border-b border-[var(--color-border)] shadow-sm shadow-[rgba(91,63,166,0.05)]"
             : "bg-transparent"
         }`}
         role="navigation"
@@ -65,21 +65,21 @@ export function Nav() {
             className="flex items-center gap-3 group focus-visible:outline-none"
             aria-label="AuraSense Technologies — Home"
           >
-            <div className="relative w-12 h-12 flex-shrink-0 overflow-hidden rounded-full">
+            <div className="relative w-11 h-11 flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
               <Image
-                src="/logo.png"
+                src="/logo-clean.png"
                 alt="AuraSense Logo"
-                width={48}
-                height={48}
-                className="w-full h-full object-cover"
+                width={44}
+                height={44}
+                className="w-full h-full object-contain filter drop-shadow-[0_2px_8px_rgba(91,63,166,0.18)]"
                 priority
               />
             </div>
             <div className="flex flex-col justify-center">
-              <span className="font-sans font-bold text-2xl tracking-[1px] text-[var(--color-white)] group-hover:text-[var(--color-amber-bright)] transition-colors duration-300 leading-none">
+              <span className="font-sans font-bold text-2xl tracking-[1px] text-[var(--color-text)] group-hover:text-[var(--color-amber)] transition-colors duration-300 leading-none">
                 AuraSense
               </span>
-              <span className="block font-mono text-[10px] tracking-[3px] text-[var(--color-amber-bright)] uppercase mt-1 leading-none">
+              <span className="block font-mono text-[10px] tracking-[3px] text-[var(--color-amber)] uppercase mt-1 leading-none font-semibold">
                 Technologies
               </span>
             </div>
@@ -94,7 +94,7 @@ export function Nav() {
                   className={`relative font-mono text-[11px] tracking-[1.5px] uppercase transition-colors duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-amber)] rounded-sm px-1 py-1 ${
                     activeSection === item.href
                       ? "text-[var(--color-amber)]"
-                      : "text-[var(--color-gray-2)] hover:text-[var(--color-white)]"
+                      : "text-[var(--color-gray-2)] hover:text-[var(--color-text)]"
                   }`}
                   aria-current={
                     activeSection === item.href ? "page" : undefined
@@ -116,10 +116,11 @@ export function Nav() {
           <div className="flex items-center gap-4">
             <button
               onClick={() => handleNavClick("#contact")}
-              className="hidden lg:flex items-center gap-2 px-5 py-2.5 border border-[var(--color-amber-border)] text-[var(--color-amber)] font-mono text-[11px] tracking-[1.5px] uppercase rounded-sm hover:bg-[var(--color-amber)] hover:text-[var(--color-void)] transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-amber)]"
+              className="hidden lg:flex items-center gap-2.5 px-6 py-2.5 font-sans font-semibold text-[13px] tracking-wide rounded-full shadow-[0_4px_16px_rgba(91,63,166,0.25)] hover:shadow-[0_6px_22px_rgba(91,63,166,0.4)] transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-amber)] hover:-translate-y-0.5 active:translate-y-0"
+              style={{ backgroundColor: "#5B3FA6", color: "#FFFFFF" }}
               aria-label="Get in touch with AuraSense"
             >
-              <span className="w-1.5 h-1.5 rounded-full bg-current animate-pulse" />
+              <span className="w-2 h-2 rounded-full bg-white animate-pulse" />
               Get in Touch
             </button>
 
@@ -131,17 +132,17 @@ export function Nav() {
               aria-expanded={mobileOpen}
             >
               <span
-                className={`block w-5 h-0.5 bg-[var(--color-white)] transition-all duration-300 ${
+                className={`block w-5 h-0.5 bg-[var(--color-text)] transition-all duration-300 ${
                   mobileOpen ? "rotate-45 translate-y-2" : ""
                 }`}
               />
               <span
-                className={`block w-5 h-0.5 bg-[var(--color-white)] transition-all duration-300 ${
+                className={`block w-5 h-0.5 bg-[var(--color-text)] transition-all duration-300 ${
                   mobileOpen ? "opacity-0" : ""
                 }`}
               />
               <span
-                className={`block w-5 h-0.5 bg-[var(--color-white)] transition-all duration-300 ${
+                className={`block w-5 h-0.5 bg-[var(--color-text)] transition-all duration-300 ${
                   mobileOpen ? "-rotate-45 -translate-y-2" : ""
                 }`}
               />
@@ -158,7 +159,7 @@ export function Nav() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -16 }}
             transition={{ duration: 0.3 }}
-            className="fixed top-16 left-0 right-0 z-[99] bg-[rgba(5,8,16,0.97)] backdrop-blur-xl border-b border-[var(--color-border)] lg:hidden"
+            className="fixed top-16 left-0 right-0 z-[99] bg-[rgba(255,255,255,0.98)] backdrop-blur-xl border-b border-[var(--color-border)] shadow-xl lg:hidden"
             role="dialog"
             aria-label="Mobile navigation"
           >
@@ -184,7 +185,8 @@ export function Nav() {
               <li>
                 <button
                   onClick={() => handleNavClick("#contact")}
-                  className="w-full py-3 border border-[var(--color-amber-border)] text-[var(--color-amber)] font-mono text-[12px] tracking-[2px] uppercase rounded-sm hover:bg-[var(--color-amber)] hover:text-[var(--color-void)] transition-all duration-300 mt-4"
+                  className="w-full py-3.5 font-sans font-semibold text-[14px] tracking-wide rounded-xl shadow-md transition-all duration-300 mt-4 active:scale-95"
+                  style={{ backgroundColor: "#5B3FA6", color: "#FFFFFF" }}
                 >
                   Get in Touch
                 </button>

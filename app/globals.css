@@ -8,13 +8,18 @@
   --font-sans: "Inter", -apple-system, sans-serif;
   --font-mono: "JetBrains Mono", monospace;
 
-  --color-void: #050810;
-  --color-abyss: #080c18;
-  --color-deep: #0d1220;
-  --color-surface: #111827;
-  --color-overlay: #1a2235;
-  --color-amber: #7e22ce;
-  --color-amber-bright: #a855f7;
+  --color-void: #F5F1FB;
+  --color-abyss: #EDE6F7;
+  --color-deep: #FFFFFF;
+  --color-surface: #FFFFFF;
+  --color-overlay: #F8F5FC;
+  --color-amber: #5B3FA6;
+  --color-amber-bright: #7452CA;
+  --color-primary: #5B3FA6;
+  --color-highlight: #9A5A1A;
+  --color-trace: #F0C48A;
+  --color-text: #241A3D;
+  --color-white: #FFFFFF;
 
   --breakpoint-sm: 640px;
   --breakpoint-md: 768px;
@@ -25,23 +30,29 @@
 
 /* ─── DESIGN TOKENS ─────────────────────────────── */
 :root {
-  --color-void: #050810;
-  --color-abyss: #080c18;
-  --color-deep: #0d1220;
-  --color-surface: #111827;
-  --color-overlay: #1a2235;
-  --color-amber: #7e22ce;
-  --color-amber-bright: #a855f7;
-  --color-amber-dim: rgba(126, 34, 206, 0.08);
-  --color-amber-glow: rgba(126, 34, 206, 0.15);
-  --color-amber-border: rgba(126, 34, 206, 0.2);
-  --color-white: #f8fafc;
-  --color-gray-1: #e2e8f0;
-  --color-gray-2: #94a3b8;
-  --color-gray-3: #475569;
-  --color-border: rgba(255, 255, 255, 0.06);
-  --color-grid: rgba(255, 255, 255, 0.03);
-  --color-cad: rgba(126, 34, 206, 0.06);
+  --color-void: #F5F1FB;
+  --color-abyss: #EDE6F7;
+  --color-deep: #FFFFFF;
+  --color-surface: #FFFFFF;
+  --color-overlay: #F8F5FC;
+  --color-primary: #5B3FA6;
+  --color-amber: #5B3FA6;
+  --color-amber-bright: #7452CA;
+  --color-amber-dim: rgba(91, 63, 166, 0.08);
+  --color-amber-glow: rgba(91, 63, 166, 0.16);
+  --color-amber-border: rgba(91, 63, 166, 0.25);
+  --color-text: #241A3D;
+  --color-white: #FFFFFF;
+  --color-true-white: #FFFFFF;
+  --color-gray-1: #3D3059;
+  --color-gray-2: #5E5577;
+  --color-gray-3: #7E749C;
+  --color-border: #D9CFEE;
+  --color-border-bright: #C4B4E4;
+  --color-grid: rgba(180, 162, 219, 0.22);
+  --color-cad: rgba(91, 63, 166, 0.05);
+  --color-highlight: #9A5A1A;
+  --color-trace: #F0C48A;
 
   --duration-fast: 150ms;
   --duration-base: 300ms;
@@ -52,29 +63,31 @@
   --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
-/* ─── RESET & BASE ───────────────────────────────── */
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
+/* ─── RESET & BASE (inside a layer so Tailwind utilities win) ─── */
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
 
-html {
-  scroll-behavior: auto; /* Lenis handles smooth scroll */
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  text-rendering: optimizeLegibility;
-}
+  html {
+    scroll-behavior: auto; /* Lenis handles smooth scroll */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
 
-body {
-  background: var(--color-void);
-  color: var(--color-white);
-  font-family: "Inter", -apple-system, sans-serif;
-  font-size: 16px;
-  line-height: 1.6;
-  overflow-x: hidden;
+  body {
+    background: var(--color-void);
+    color: var(--color-text);
+    font-family: "Inter", -apple-system, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
 }
 
 /* ─── TYPOGRAPHY SYSTEM ──────────────────────────── */
@@ -144,12 +157,12 @@ body {
 
 .engineering-grid-fine {
   background-image: linear-gradient(
-      rgba(255, 255, 255, 0.015) 1px,
+      rgba(180, 162, 219, 0.14) 1px,
       transparent 1px
     ),
     linear-gradient(
       90deg,
-      rgba(255, 255, 255, 0.015) 1px,
+      rgba(180, 162, 219, 0.14) 1px,
       transparent 1px
     );
   background-size: 16px 16px;
@@ -197,34 +210,38 @@ body {
   border-width: 0 1px 1px 0;
 }
 
-/* ─── AMBER GLOW ──────────────────────────────────── */
+/* ─── GLOW & ACCENTS ──────────────────────────────── */
 .amber-glow {
-  box-shadow: 0 0 40px var(--color-amber-glow),
-    0 0 80px rgba(126, 34, 206, 0.05);
+  box-shadow: 0 4px 24px rgba(91, 63, 166, 0.12),
+    0 12px 48px rgba(91, 63, 166, 0.06);
 }
 
 .amber-text-glow {
-  text-shadow: 0 0 40px rgba(126, 34, 206, 0.4);
+  text-shadow: 0 0 32px rgba(91, 63, 166, 0.2);
 }
 
 /* ─── SCROLLBAR ───────────────────────────────────── */
 ::-webkit-scrollbar {
-  width: 4px;
+  width: 6px;
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--color-abyss);
+  background: var(--color-void);
 }
 
 ::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
   background: var(--color-amber);
-  border-radius: 2px;
 }
 
 /* ─── SELECTION ───────────────────────────────────── */
 ::selection {
-  background: rgba(126, 34, 206, 0.25);
-  color: var(--color-white);
+  background: rgba(91, 63, 166, 0.18);
+  color: #241A3D;
 }
 
 /* ─── FOCUS VISIBLE ───────────────────────────────── */
@@ -241,39 +258,38 @@ body {
   inset: 0;
   z-index: 9999;
   pointer-events: none;
-  opacity: 0.025;
+  opacity: 0.012;
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='1'/%3E%3C/svg%3E");
 }
 
-/* ─── SECTION BASE ────────────────────────────────── */
-.section-base {
-  padding: 120px 0;
-  position: relative;
-  overflow: hidden;
-}
-
-@media (max-width: 768px) {
+/* ─── SECTION BASE & CONTAINER (layered so utilities can override) ─── */
+@layer components {
   .section-base {
-    padding: 80px 0;
+    padding: 120px 0;
+    position: relative;
+    overflow: hidden;
   }
-}
 
-/* ─── CONTAINER ───────────────────────────────────── */
-.container-site {
+  .container-site {
     max-width: 1440px;
     margin: 0 auto;
     padding: 0 64px;
-}
-
-@media (max-width: 1024px) {
-  .container-site {
-    padding: 0 48px;
   }
-}
 
-@media (max-width: 768px) {
-  .container-site {
-    padding: 0 24px;
+  @media (max-width: 1024px) {
+    .container-site {
+      padding: 0 48px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .section-base {
+      padding: 80px 0;
+    }
+
+    .container-site {
+      padding: 0 24px;
+    }
   }
 }
 
