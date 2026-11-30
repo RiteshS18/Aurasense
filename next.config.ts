@@ -15,6 +15,18 @@ const nextConfig: NextConfig = {
 
   // Turbopack config (Next.js 16 default bundler)
   turbopack: {},
+
+  // Serve the standalone HTML website at "/"
+  async rewrites() {
+    return {
+      beforeFiles: [
+        {
+          source: "/",
+          destination: "/site.html",
+        },
+      ],
+    };
+  },
 };
 
 export default nextConfig;
